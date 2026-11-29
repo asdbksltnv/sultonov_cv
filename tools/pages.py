@@ -154,6 +154,21 @@ def structured(p):
     return jsonld({"@context": "https://schema.org", "@graph": graph})
 
 
+# Visitor analytics, shared by every built page (tools/blog.py uses it too).
+# GoatCounter: cookie-free. Dashboard: https://asadbeksultonov.goatcounter.com
+# Google Analytics 4: stream "MyCV", measurement ID below. Dashboard: analytics.google.com
+GA_ID = "G-W4Q0P9V0GH"
+ANALYTICS = f"""<!-- Visitor analytics: GoatCounter and Google Analytics -->
+<script data-goatcounter="https://asadbeksultonov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', '{GA_ID}');
+</script>"""
+
+
 def head(p):
     canonical = url(p["file"])
     tail = "" if p["file"] == "index.html" else p["file"]
@@ -205,9 +220,7 @@ def head(p):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<!-- Visitor analytics (GoatCounter: cookie-free, no consent banner needed).
-     Dashboard: https://asadbeksultonov.goatcounter.com -->
-<script data-goatcounter="https://asadbeksultonov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{ANALYTICS}
 {structured(p)}
 </head>
 <body>

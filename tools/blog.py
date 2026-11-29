@@ -382,9 +382,7 @@ def head(lang, title, desc, canonical_path, alt_page, image, og_type, image_alt=
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}css/style.css">
-<!-- Visitor analytics (GoatCounter: cookie-free, no consent banner needed).
-     Dashboard: https://asadbeksultonov.goatcounter.com -->
-<script data-goatcounter="https://asadbeksultonov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{pages.ANALYTICS}
 </head>
 <body>
 
