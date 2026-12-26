@@ -1,4 +1,4 @@
-<!-- @dsCard height=344 -->
+<!-- @dsCard height=344 width=960 -->
 <!doctype html>
 <html lang="en">
 <head>
@@ -8,55 +8,26 @@
 <title>Personal CV design system</title>
 <style>
   html, body { margin:0; height:100%; }
-  body { background:var(--surface-page); color:var(--text-primary); font-family:var(--font-sans); overflow:hidden; }
+  body { overflow:hidden; }
+  /* one raised panel bled off the top, holding the large light figures of the facts card and a pressed well: the whole material in one picture */
   .cover { position:relative; width:960px; height:344px; overflow:hidden; }
-  .band { position:absolute; top:0; left:0; width:960px; height:112px; display:block; }
-  .ink { fill:var(--text-primary); }
-  .gold { fill:var(--mark-accent); }
-  .tint { fill:var(--surface-accent-subtle); }
-  .stone { fill:var(--border-strong); }
-  .muted { fill:var(--mark-muted); }
-  .blk { rx:var(--r-3xl); }
-  .pill { rx:4px; }
-  .now { stroke:var(--text-primary); stroke-width:1; stroke-dasharray:2 3; }
-  .words { position:absolute; left:var(--s-400); right:var(--s-400); bottom:var(--s-400); }
-  .name { margin:0; font-size:64px; line-height:.95; font-weight:600; letter-spacing:-.025em; color:var(--text-primary); }
-  .tag { margin:var(--s-75) 0 0 2px; font-size:14px; line-height:20px; color:var(--text-secondary); }
+  .panel { position:absolute; top:-40px; left:var(--s-400); right:var(--s-400); height:176px; padding:64px var(--s-300) var(--s-300); border:1px solid var(--edge); border-radius:var(--r-3xl); background:var(--face); box-shadow:var(--raise-lg); }
+  .figures { display:grid; grid-template-columns:repeat(4, 1fr) 2fr; align-items:center; gap:var(--s-300); height:88px; }
+  .figures b { padding-left:var(--s-100); font:300 4.5rem/1 var(--font); letter-spacing:-.05em; }
+  .well { display:flex; align-items:center; gap:var(--s-75); height:56px; padding:0 var(--s-300); border-radius:var(--r-full); background:var(--face-well); box-shadow:var(--press); }
+  .well i { flex:1; height:8px; border-radius:var(--r-full); background:var(--mark-accent); box-shadow:var(--glow); }
+  .well i:last-child { background:var(--mark-muted); box-shadow:none; }
+  .words { position:absolute; left:var(--s-500); right:var(--s-400); bottom:var(--s-400); }
+  .name { margin:0 0 0 -3px; font-size:60px; line-height:1; font-weight:300; letter-spacing:-.05em; }
+  .tag { margin:var(--s-100) 0 0; font:var(--body-6); color:var(--text-secondary); }
 </style>
 </head>
 <body>
 <div class="cover">
-<svg class="band" viewBox="0 0 960 112" width="960" height="112" aria-hidden="true">
-<!--
-  blocks      ink text-primary 320×136 · gold mark-accent 160×104 · tint surface-accent-subtle 304×136 · stone border-strong 152×88, all bled off the top (stone off the right) — about a third of the band
-  arrangement top-band skeleton (the name is two lines too wide for the 440px zone): a strip of unequal blocks, the way the site lays out its 7:5 grids, s-200 gutters
-  pattern     the career timeline and the language meter: from "Gold is the only hue … mark-accent marks data": 8px pills (ratio-bar height, r-full) at an s-200 pitch, ongoing in mark-accent, done in mark-muted, a dashed now-line, two 5-step meters
-  scales      sides in s-200 multiples; gutters s-200; pitch s-200; corners r-3xl; pills r-full (half of 8px)
--->
-<rect class="ink blk" x="0" y="-24" width="320" height="136" rx="24"/>
-<rect class="gold blk" x="336" y="-24" width="160" height="104" rx="24"/>
-<rect class="tint blk" x="512" y="-24" width="304" height="136" rx="24"/>
-<rect class="stone blk" x="832" y="-24" width="152" height="88" rx="24"/>
-<rect class="muted pill" x="32" y="20" width="144" height="8" rx="4"/>
-<rect class="muted pill" x="80" y="36" width="176" height="8" rx="4"/>
-<rect class="muted pill" x="128" y="52" width="48" height="8" rx="4"/>
-<rect class="gold pill" x="176" y="68" width="112" height="8" rx="4"/>
-<rect class="gold pill" x="224" y="84" width="64" height="8" rx="4"/>
-<rect class="gold pill" x="536" y="64" width="24" height="8" rx="4"/>
-<rect class="gold pill" x="568" y="64" width="24" height="8" rx="4"/>
-<rect class="gold pill" x="600" y="64" width="24" height="8" rx="4"/>
-<rect class="gold pill" x="632" y="64" width="24" height="8" rx="4"/>
-<rect class="gold pill" x="664" y="64" width="24" height="8" rx="4"/>
-<rect class="gold pill" x="536" y="84" width="24" height="8" rx="4"/>
-<rect class="gold pill" x="568" y="84" width="24" height="8" rx="4"/>
-<rect class="muted pill" x="600" y="84" width="24" height="8" rx="4"/>
-<rect class="muted pill" x="632" y="84" width="24" height="8" rx="4"/>
-<rect class="muted pill" x="664" y="84" width="24" height="8" rx="4"/>
-<line class="now" x1="760" x2="760" y1="0" y2="112"/>
-</svg>
+<div class="panel" aria-hidden="true"><div class="figures"><b>3.81</b><b>2</b><b>4</b><b>4</b><span class="well"><i></i><i></i><i></i><i></i><i></i></span></div></div>
 <div class="words">
-<h1 class="name">Personal CV<br>design system</h1>
-<p class="tag">Quiet neutrals, one gold accent, Geist for words and Geist Mono for figures.</p>
+<h1 class="name">Personal CV design system</h1>
+<p class="tag">One pale material, raised and pressed. One orange accent. Geist for words, Geist Mono for dates and data.</p>
 </div>
 </div>
 </body>

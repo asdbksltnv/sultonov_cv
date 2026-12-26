@@ -1,6 +1,6 @@
 # Icons
 
-The site's own sprite: twelve Phosphor Regular shapes on a 256-unit grid, filled paths. These files are inked `gray-870` (#181818) for display; in pages draw the same paths inline as `<svg class="icon" viewBox="0 0 256 256">` so they take `currentColor`.
+The site's own sprite: twelve Phosphor Regular shapes on a 256-unit grid, filled paths. These files are inked `gray-870` (#2c313a) for display; in pages draw the same paths inline as `<svg class="icon" viewBox="0 0 256 256">` so they take `currentColor`.
 
 - `envelope.svg` — Email actions ("Email me").
 - `arrow-right.svg` — Go to a page; trails the label and nudges right on hover. Also "Older" in the pager.
