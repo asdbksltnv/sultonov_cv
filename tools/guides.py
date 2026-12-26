@@ -47,7 +47,7 @@ UI = {
         sub="Tizza, bel va operatsiyalar haqida oddiy tilda. Har bir raqam ilmiy manbaga tayanadi.",
         all="Barcha qoʻllanmalar", read="Oʻqish", contents="Mundarija", sources="Manbalar", photos="Suratlar", photo="Surat",
         changed="tahrirlangan", domain="umumiy mulk",
-        by="Muallif", role="ortopediya ordinatori (2-yil), Akfa Medline University Hospital, Toshkent",
+        by="Muallif", role="Akfa Medline University Hospital, Toshkent",
         reviewed="Tibbiy tekshiruv", updated="Yangilangan", minutes="%d daqiqalik oʻqish",
         myth="Afsona", fact="Haqiqat", related="Yana oʻqing",
         note="Bu maʼlumot shifokor koʻrigi oʻrnini bosmaydi. Tashxis va davolashni shifokoringiz bilan hal qiling.",
