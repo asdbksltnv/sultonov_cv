@@ -1191,6 +1191,7 @@ html:not(.js) .chart-table{ display: block; }
   border: 1px solid var(--border);
   border-radius: var(--r-xl);
 }
+.page-link-photo img{ aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 62%; }
 .page-link-text{ display: flex; flex-direction: column; gap: var(--s-75); align-self: stretch; }
 @media (max-width: 600px){
   .page-link-feature{ flex-direction: column; align-items: stretch; }
@@ -1474,14 +1475,14 @@ section[id]{ scroll-margin-top: var(--s-800); }
   .media-grid{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* The pill needs room for brand, seven links, the language switch and the CTA
+/* The pill needs room for brand, eight links, the language switch and the CTA
    (Russian labels are the longest) */
-@media (max-width: 1140px){
+@media (max-width: 1200px){
   .nav-bar{ width: 100%; }
   .nav-links, .nav-bar > .nav-cta, .nav-bar > .lang-switch{ display: none; }
   .nav-toggle{ display: block; }
 }
-@media (min-width: 1141px){
+@media (min-width: 1201px){
   .nav-panel{ display: none; }
 }
 
@@ -1579,6 +1580,74 @@ section[id]{ scroll-margin-top: var(--s-800); }
   .btn-sm{ padding: var(--s-100) var(--s-200); }
   .chart-table summary{ padding-block: var(--s-100); }
   .doi{ padding-block: var(--s-75); }
+}
+
+/* ---------- Patient guides ---------- */
+.guide .post-header{ padding-top: calc(var(--s-900) + var(--s-400)); }
+.guide .post-title{ hyphens: manual; }
+.guide-info{ display: grid; gap: var(--s-50); margin-top: var(--s-300); color: var(--text-secondary); }
+.guide-info div{ display: flex; flex-wrap: wrap; gap: 0 var(--s-75); }
+.guide-info dt{ color: var(--text-tertiary); }
+.guide-info dd{ margin: 0; }
+.guide-draft{
+  margin-bottom: var(--s-300);
+  padding: var(--s-100) var(--s-200);
+  border: 1px solid var(--mark-accent);
+  border-radius: var(--r-lg);
+  color: var(--text-accent);
+}
+.guide-toc{ padding: var(--s-300); border-radius: var(--r-2xl); background: var(--face-well); box-shadow: var(--press-sm); }
+.guide-toc p{ color: var(--text-primary); }
+.guide-toc ol{ margin: var(--s-100) 0 0; padding: 0; list-style: none; }
+.guide-toc a{ display: block; padding-block: var(--s-50); color: var(--text-secondary); text-decoration: none; }
+.guide-toc a:hover{ color: var(--text-primary); text-decoration: underline; text-underline-offset: 3px; }
+.guide h2[id]{ scroll-margin-top: calc(var(--s-900) + var(--s-200)); }
+.guide .bullets{ max-width: none; font: inherit; }
+.guide-box{ padding: var(--s-300); border-radius: var(--r-2xl); }
+.guide-box > * + *{ margin-top: var(--s-200); }
+.guide-answer{ background: var(--surface-accent-subtle); }
+.guide-answer p, .guide-answer .bullets{ color: var(--text-primary); }
+.guide-urgent{ background: var(--face); box-shadow: var(--raise); border: 2px solid var(--text-primary); }
+.guide-urgent p, .guide-urgent .bullets{ color: var(--text-primary); }
+.guide-steps{ display: grid; gap: var(--s-200); margin: var(--s-300) 0 0; padding: 0; list-style: none; counter-reset: step; color: var(--text-secondary); }
+.guide-steps li{ position: relative; padding-left: var(--s-500); counter-increment: step; }
+.guide-steps li::before{ content: counter(step) "."; position: absolute; left: 0; color: var(--text-accent); font-weight: 600; font-variant-numeric: tabular-nums; }
+.guide-table{ overflow-x: auto; background: var(--face); box-shadow: var(--raise); border: 1px solid var(--edge); border-radius: var(--r-xl); }
+.guide-table table{ width: 100%; border-collapse: collapse; font: var(--body-6); }
+.guide-table th, .guide-table td{ padding: var(--s-100) var(--s-200); text-align: left; vertical-align: top; }
+.guide-table thead th{ background: var(--surface-subtle); color: var(--text-primary); font-weight: 600; }
+.guide-table tbody th{ color: var(--text-primary); font-weight: 500; }
+.guide-table tbody tr{ border-top: 1px solid var(--border); }
+.guide-table td{ color: var(--text-secondary); }
+.guide-myth{ border: 1px solid var(--edge); border-radius: var(--r-2xl); overflow: hidden; background: var(--face); box-shadow: var(--raise); }
+.guide-myth h3{ margin: 0; padding: var(--s-300); }
+.guide-myth .badge{ display: table; margin-bottom: var(--s-100); }
+.guide-fact{ padding: var(--s-300); background: var(--surface-card); border-top: 1px solid var(--border); }
+.guide-fact > p + p{ margin-top: var(--s-200); }
+.guide .post-body h3 + p{ margin-top: var(--s-100); }
+.cite{ font-size: 0.7em; line-height: 0; margin-left: 2px; white-space: nowrap; }
+.cite a{ color: var(--text-accent); text-decoration: none; padding: 4px 1px; }
+.cite a:hover{ text-decoration: underline; }
+.credit{ color: var(--text-tertiary); }
+.guide figcaption{ color: var(--text-secondary); }
+.guide .post-gallery .post-photo img{ aspect-ratio: 1; object-fit: contain; }
+.guide-note{ padding-top: var(--s-300); border-top: 1px solid var(--border); }
+.guide-sources{ display: grid; gap: var(--s-100); padding-left: var(--s-300); color: var(--text-secondary); overflow-wrap: anywhere; }
+.guide-list-credit{ margin-top: var(--s-300); color: var(--text-secondary); }
+.guide-list-credit a{ text-decoration: underline; }
+ol.guide-sources{ list-style: decimal; }
+.guide-sources li::marker{ color: var(--text-accent); font-variant-numeric: tabular-nums; }
+.guide-sources li{ scroll-margin-top: calc(var(--s-900) + var(--s-200)); }
+.guide-sources li:target{ background: var(--surface-accent-subtle); border-radius: var(--r); }
+@media (max-width: 600px){
+  .guide .bullets li::before{ top: 9px; }
+  .guide-toc, .guide-box, .guide-myth h3, .guide-fact{ padding: var(--s-200); }
+  .guide-table{ overflow: visible; }
+  .guide-table thead{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .guide-table tr{ display: block; padding: var(--s-100) var(--s-200); }
+  .guide-table tbody tr:first-child{ border-top: 0; }
+  .guide-table th, .guide-table td{ display: block; padding: var(--s-50) 0; }
+  .guide-table td[data-label]::before{ content: attr(data-label) ": "; color: var(--text-tertiary); }
 }
 
 /* ---------- Reduced motion: opacity only, no movement ---------- */

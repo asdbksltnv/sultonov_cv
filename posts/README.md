@@ -65,6 +65,12 @@ git push
 
 The build stops with a clear message if a photo is missing or the date is in the wrong format.
 
+## Hosting on Cloudflare
+
+The settings are in `wrangler.jsonc`, `_headers` and `.assetsignore` (files kept off the
+website). `python3 tools/build.py` also writes `_redirects`, so new posts work with and
+without `.html`. To publish by hand from the `site` folder: `npx wrangler deploy`.
+
 ## View counts
 
 Each post shows how many times it was viewed, added up across all three languages. The

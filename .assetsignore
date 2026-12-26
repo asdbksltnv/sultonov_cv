@@ -1,0 +1,17 @@
+# Files that stay in the project but are not published on the website.
+.git
+.gitignore
+.assetsignore
+.wrangler
+.DS_Store
+__pycache__
+node_modules
+wrangler.jsonc
+render.yaml
+_redirects
+_headers
+/src
+/tools
+/worker
+/posts/**/*.md
+.preview

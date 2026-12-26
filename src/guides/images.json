@@ -1,0 +1,113 @@
+{
+ "disc-mri": {
+  "file": "disc-mri.jpg",
+  "author": "Miguel Tremblay",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Hernie_discale_L4_L5.png"
+  ],
+  "changed": false
+ },
+ "disc-drawing": {
+  "file": "disc-drawing.jpg",
+  "author": "Laboratoires Servier",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Disc_herniation_--_Smart-Servier.png"
+  ],
+  "changed": false
+ },
+ "discectomy-drawing": {
+  "file": "discectomy-drawing.jpg",
+  "author": "BruceBlaus / Blausen.com staff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Blausen_0319_Discectomy.png"
+  ],
+  "changed": false
+ },
+ "park-path": {
+  "file": "park-path.jpg",
+  "author": "Yunuskhuja Tuygunkhujaev",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:TashkentParks.jpg"
+  ],
+  "changed": false
+ },
+ "park-trees": {
+  "file": "park-trees.jpg",
+  "author": "Yunuskhuja Tuygunkhujaev",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Tashkeeeent.jpg"
+  ],
+  "changed": false
+ },
+ "knee-compare": {
+  "file": "knee-compare.jpg",
+  "author": "J. Lengerke",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Roe-Gonarthrose.jpg"
+  ],
+  "changed": true
+ },
+ "knee-osteophytes": {
+  "file": "knee-osteophytes.jpg",
+  "author": "James Heilman, MD",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Osteoarthritis_left_knee.jpg"
+  ],
+  "changed": false
+ },
+ "rehab-bikes": {
+  "file": "rehab-bikes.jpg",
+  "author": "Happi Raphael",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Appareils_de_R%C3%A9%C3%A9ducation_-_Kin%C3%A9sith%C3%A9rapie_Hopital_Laquinitinie_Cameroun_02.jpg"
+  ],
+  "changed": false
+ },
+ "knee-implant": {
+  "file": "knee-implant.jpg",
+  "author": "Graichen, Mikael Häggström",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Knee_prosthesis_components.jpg"
+  ],
+  "changed": true
+ },
+ "knee-xray-after": {
+  "file": "knee-xray-after.jpg",
+  "author": "Mikael Häggström, M.D.",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Postoperative_X-ray_of_normal_knee_prosthesis,_anteroposterior_view.jpg",
+   "https://commons.wikimedia.org/wiki/File:Postoperative_X-ray_of_normal_knee_prosthesis,_lateral_view.jpg"
+  ],
+  "changed": true
+ },
+ "knee-surgery": {
+  "file": "knee-surgery.jpg",
+  "author": "Trevor Andersen, U.S. Navy",
+  "license": "Public domain",
+  "license_url": "",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Navy_doctors_from_USNS_Mercy_perform_joint_replacement_surgery_in_Vietnam_during_Pacific_Partnership_2015_150818-N-UQ938-107.jpg"
+  ],
+  "changed": false
+ }
+}

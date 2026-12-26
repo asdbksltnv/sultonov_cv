@@ -1,0 +1,74 @@
+{
+ "draft": false,
+ "order": 3,
+ "published": "2026-12-26",
+ "updated": "2026-12-26",
+ "reviewed_by": null,
+ "reviewed_on": null,
+ "about": {
+  "type": "MedicalProcedure"
+ },
+ "cover": "knee-xray-after",
+ "related": [
+  "tizza-ogrigi",
+  "bel-churrasi"
+ ],
+ "sources": {
+  "niceoa": {
+   "cite": "NICE guideline NG226. Osteoarthritis in over 16s: diagnosis and management. 2022.",
+   "url": "https://www.nice.org.uk/guidance/ng226"
+  },
+  "skou": {
+   "cite": "Skou ST, et al. A randomized, controlled trial of total knee replacement. N Engl J Med. 2015.",
+   "url": "https://doi.org/10.1056/NEJMoa1505467"
+  },
+  "evans": {
+   "cite": "Evans JT, et al. How long does a knee replacement last? A systematic review and meta-analysis. Lancet. 2019.",
+   "url": "https://doi.org/10.1016/S0140-6736(18)32531-5"
+  },
+  "beswick": {
+   "cite": "Beswick AD, et al. What proportion of patients report long-term pain after total hip or knee replacement for osteoarthritis? BMJ Open. 2012.",
+   "url": "https://doi.org/10.1136/bmjopen-2011-000435"
+  },
+  "nhstkr": {
+   "cite": "NHS. Knee replacement.",
+   "url": "https://www.nhs.uk/tests-and-treatments/knee-replacement/"
+  },
+  "bayliss": {
+   "cite": "Bayliss LE, et al. The effect of patient age at intervention on risk of implant revision after total replacement of the hip or knee. Lancet. 2017.",
+   "url": "https://doi.org/10.1016/S0140-6736(17)30059-4"
+  },
+  "jin": {
+   "cite": "Jin X, et al. Estimating incidence rates of periprosthetic joint infection after hip and knee arthroplasty for osteoarthritis. Bone Joint J. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36047015/"
+  },
+  "januel": {
+   "cite": "Januel JM, et al. Symptomatic in-hospital deep vein thrombosis and pulmonary embolism following hip and knee arthroplasty among patients receiving recommended prophylaxis. JAMA. 2012.",
+   "url": "https://doi.org/10.1001/jama.2011.2029"
+  },
+  "hunt": {
+   "cite": "Hunt LP, et al. 45-day mortality after 467,779 knee replacements for osteoarthritis. Lancet. 2014.",
+   "url": "https://doi.org/10.1016/S0140-6736(14)60540-7"
+  },
+  "prehab": {
+   "cite": "Punnoose A, et al. Prehabilitation for patients undergoing orthopedic surgery: a systematic review and meta-analysis. JAMA Netw Open. 2023.",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2023.8050"
+  },
+  "orange": {
+   "cite": "Orange GM, et al. Physical function following total knee arthroplasty for osteoarthritis: a longitudinal systematic review with meta-analysis. J Orthop Sports Phys Ther. 2025.",
+   "url": "https://doi.org/10.2519/jospt.2024.12570"
+  },
+  "rusche": {
+   "cite": "Rusche A, et al. Perioperative complications and postoperative outcome of primary total knee arthroplasty in octogenarians: a systematic review. J Orthop. 2025.",
+   "url": "https://doi.org/10.1016/j.jor.2025.05.025"
+  },
+  "kneel": {
+   "cite": "Wallace SJS, Berger RA. Most patients can kneel after total knee arthroplasty. J Arthroplasty. 2019.",
+   "url": "https://doi.org/10.1016/j.arth.2019.01.047"
+  },
+  "robot": {
+   "cite": "Ruangsomboon P, et al. Clinical and radiological outcomes of robotic-assisted versus conventional total knee arthroplasty. Acta Orthop. 2023.",
+   "url": "https://doi.org/10.2340/17453674.2023.9411"
+  }
+ }
+}

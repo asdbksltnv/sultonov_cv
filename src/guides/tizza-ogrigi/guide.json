@@ -1,0 +1,94 @@
+{
+ "draft": false,
+ "order": 2,
+ "published": "2026-12-26",
+ "updated": "2026-12-26",
+ "reviewed_by": null,
+ "reviewed_on": null,
+ "about": {
+  "type": "MedicalCondition"
+ },
+ "cover": "knee-compare",
+ "related": [
+  "tizza-endoprotezi",
+  "bel-churrasi"
+ ],
+ "sources": {
+  "niceoa": {
+   "cite": "NICE guideline NG226. Osteoarthritis in over 16s: diagnosis and management. 2022.",
+   "url": "https://www.nice.org.uk/guidance/ng226"
+  },
+  "gbd": {
+   "cite": "GBD 2021 Osteoarthritis Collaborators. Global, regional, and national burden of osteoarthritis, 1990–2020 and projections to 2050. Lancet Rheumatol. 2023.",
+   "url": "https://doi.org/10.1016/S2665-9913(23)00163-7"
+  },
+  "oarsi": {
+   "cite": "Bannuru RR, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. Osteoarthritis Cartilage. 2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31278997/"
+  },
+  "nhsknee": {
+   "cite": "NHS. Knee pain.",
+   "url": "https://www.nhs.uk/conditions/knee-pain/"
+  },
+  "lawford": {
+   "cite": "Lawford BJ, et al. Exercise for osteoarthritis of the knee. Cochrane Database Syst Rev. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39625083/"
+  },
+  "versus": {
+   "cite": "Versus Arthritis. Exercises for the knees.",
+   "url": "https://www.versusarthritis.org/about-arthritis/exercising-with-arthritis/exercises-for-healthy-joints/exercises-for-the-knees/"
+  },
+  "messier2005": {
+   "cite": "Messier SP, et al. Weight loss reduces knee-joint loads in overweight and obese older adults with knee osteoarthritis. Arthritis Rheum. 2005.",
+   "url": "https://doi.org/10.1002/art.21139"
+  },
+  "messier2013": {
+   "cite": "Messier SP, et al. Effects of intensive diet and exercise on knee joint loads, inflammation, and clinical outcomes: the IDEA randomized clinical trial. JAMA. 2013.",
+   "url": "https://doi.org/10.1001/jama.2013.277669"
+  },
+  "derry": {
+   "cite": "Derry S, et al. Topical NSAIDs for chronic musculoskeletal pain in adults. Cochrane Database Syst Rev. 2016.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27103611/"
+  },
+  "mcalindon": {
+   "cite": "McAlindon TE, et al. Effect of intra-articular triamcinolone vs saline on knee cartilage volume and pain. JAMA. 2017.",
+   "url": "https://doi.org/10.1001/jama.2017.5283"
+  },
+  "pereira": {
+   "cite": "Pereira TV, et al. Viscosupplementation for knee osteoarthritis: systematic review and meta-analysis. BMJ. 2022.",
+   "url": "https://doi.org/10.1136/bmj-2022-069722"
+  },
+  "bennell": {
+   "cite": "Bennell KL, et al. Effect of intra-articular platelet-rich plasma vs placebo injection: the RESTORE randomized clinical trial. JAMA. 2021.",
+   "url": "https://doi.org/10.1001/jama.2021.19415"
+  },
+  "siemieniuk": {
+   "cite": "Siemieniuk RAC, et al. Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline. BMJ. 2017.",
+   "url": "https://doi.org/10.1136/bmj.j1982"
+  },
+  "brignardello": {
+   "cite": "Brignardello-Petersen R, et al. Knee arthroscopy versus conservative management in patients with degenerative knee disease: a systematic review. BMJ Open. 2017.",
+   "url": "https://doi.org/10.1136/bmjopen-2017-016114"
+  },
+  "osteophyte": {
+   "cite": "Liu K, et al. Microstructural and histomorphological features of osteophytes in late-stage human knee osteoarthritis. Joint Bone Spine. 2022.",
+   "url": "https://doi.org/10.1016/j.jbspin.2022.105353"
+  },
+  "crepitus": {
+   "cite": "Couch JL, et al. Noisy knees: knee crepitus prevalence and association with structural pathology, a systematic review and meta-analysis. Br J Sports Med. 2025.",
+   "url": "https://doi.org/10.1136/bjsports-2024-108866"
+  },
+  "walking": {
+   "cite": "Lo GH, et al. Association between walking for exercise and symptomatic and structural progression in individuals with knee osteoarthritis. Arthritis Rheumatol. 2022.",
+   "url": "https://doi.org/10.1002/art.42241"
+  },
+  "running": {
+   "cite": "Alentorn-Geli E, et al. The association of recreational and competitive running with hip and knee osteoarthritis. J Orthop Sports Phys Ther. 2017.",
+   "url": "https://doi.org/10.2519/jospt.2017.7137"
+  },
+  "wandel": {
+   "cite": "Wandel S, et al. Effects of glucosamine, chondroitin, or placebo in patients with osteoarthritis of hip or knee: network meta-analysis. BMJ. 2010.",
+   "url": "https://doi.org/10.1136/bmj.c4675"
+  }
+ }
+}

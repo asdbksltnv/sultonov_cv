@@ -12,6 +12,7 @@ Edit the files in src/ (or the page list below), then run from the site folder:
     python3 tools/build.py
 """
 import datetime
+import glob
 import html
 import json
 import os
@@ -54,6 +55,22 @@ PAGES = [
 ]
 MENU = ["about", "experience", "research", "achievements", "skills", "projects"]
 BLOG = dict(file="blog/", key="blog", name="Blog")
+
+# Patient guides exist in Uzbek and Russian only: (folder inside uz/ or ru/, menu label)
+PATIENTS = {"uz": ("bemorlarga/", "Bemorlarga"), "ru": ("patsientam/", "Пациентам")}
+
+
+def patient_link(lang):
+    """The menu link to the patient guides, or None while no guide is published in that language."""
+    if lang not in PATIENTS:
+        return None
+    for f in glob.glob(os.path.join(ROOT, "src", "guides", "*", "guide.json")):
+        with open(f, encoding="utf-8") as fh:
+            draft = json.load(fh).get("draft", True)
+        if not draft and os.path.exists(os.path.join(os.path.dirname(f), lang + ".md")):
+            return PATIENTS[lang]
+    return None
+
 
 PERSON_ID = BASE + "#person"
 PERSON = {

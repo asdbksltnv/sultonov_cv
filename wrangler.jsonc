@@ -1,0 +1,17 @@
+{
+  // Cloudflare hosting for asadbeksultonov.com. See posts/README.md for publishing.
+  "name": "asadbeksultonov",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    // Videos go through worker/index.js so they play on iPhones.
+    "run_worker_first": ["/*.mp4"],
+    // Serve files at their exact address, so /about.html stays /about.html.
+    // Folder addresses (/, /uz/, /blog/) come from the generated _redirects file.
+    "html_handling": "none",
+    "not_found_handling": "404-page"
+  }
+}

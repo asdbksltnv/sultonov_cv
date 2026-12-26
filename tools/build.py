@@ -8,6 +8,9 @@
 2. tools/i18n.py  builds the Uzbek (uz/) and Russian (ru/) versions of them
 3. tools/blog.py  builds the blog (blog/, uz/blog/, ru/blog/) from posts/,
                   the old gallery redirects, and sitemap.xml
+4. tools/guides.py builds the patient guides (uz/bemorlarga/, ru/patsientam/)
+                  from src/guides/, leaving out drafts
+5. tools/redirects.py  writes _redirects, the address rules for Cloudflare
 """
 import os
 import sys
@@ -18,7 +21,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pages  # noqa: E402
 import i18n  # noqa: E402
 import blog  # noqa: E402
+import guides  # noqa: E402
+import redirects  # noqa: E402
 
 pages.main()
 i18n.main()
 blog.main()
+guides.main()
+redirects.main()
