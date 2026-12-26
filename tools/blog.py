@@ -359,8 +359,7 @@ def head(lang, title, desc, canonical_path, alt_page, image, og_type, image_alt=
 <meta name="description" content="{e(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Asadbek Sultonov">
-<meta name="theme-color" content="#FAFAF9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#181818" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#E9ECF1">
 <link rel="canonical" href="{BASE}{canonical_path}">
 {alts}
 <meta property="og:type" content="{og_type}">
@@ -380,7 +379,7 @@ def head(lang, title, desc, canonical_path, alt_page, image, og_type, image_alt=
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}css/style.css">
 {pages.ANALYTICS}
 </head>

@@ -188,8 +188,7 @@ def head(p):
 <meta name="description" content="{e(p["desc"])}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Asadbek Sultonov">
-<meta name="theme-color" content="#FAFAF9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#181818" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#E9ECF1">
 <link rel="canonical" href="{canonical}">
 {alts}
 <link rel="alternate" hreflang="x-default" href="{canonical}">
@@ -218,7 +217,7 @@ def head(p):
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 {ANALYTICS}
 {structured(p)}

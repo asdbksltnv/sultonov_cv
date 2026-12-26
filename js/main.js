@@ -449,6 +449,202 @@
     document.querySelectorAll(".tagline-text .word").forEach(function(w){ w.classList.add("is-on"); });
   });
 
+  /* ---------------- Career calendar ----------------
+     Built from the list of dated entries inside [data-calendar].
+     "Year" shows the twelve months of one year; "All years" unfolds
+     the rest. The raised thumb slides to the chosen month, the big
+     number and the entry below change with it. */
+  document.querySelectorAll("[data-calendar]").forEach(function(cal){
+    var list = cal.querySelector("ol");
+    var text = function(name){ return cal.getAttribute("data-" + name) || ""; };
+    var months = text("months").split("|");
+    var entries = Array.prototype.map.call(list.children, function(li){
+      var time = li.querySelector("time"), link = li.querySelector("a");
+      var p = time.getAttribute("datetime").split("-");
+      return {
+        year: +p[0], month: +p[1] - 1, day: time.getAttribute("data-day"),
+        href: link.getAttribute("href"),
+        title: link.querySelector("b").textContent, note: link.querySelector("span").textContent
+      };
+    });
+    if(!entries.length || months.length !== 12) return;
+
+    var el = function(tag, cls, parent, str){
+      var n = document.createElement(tag);
+      if(cls) n.className = cls;
+      if(str !== undefined) n.textContent = str;
+      if(parent) parent.appendChild(n);
+      return n;
+    };
+    var icon = function(name, parent){
+      var svg = svgEl("svg", { "class": "icon", "aria-hidden": "true" }, parent);
+      svgEl("use", { href: "#i-" + name }, svg);
+    };
+
+    var firstYear = entries[0].year, lastYear = entries[entries.length - 1].year;
+    var current = entries.length - 1;            // entry on show; -1 for an empty month
+    var year = entries[current].year, month = entries[current].month;
+    var all = false;
+
+    // switch and link to every achievement
+    var top = el("div", "cal-top", cal);
+    var seg = el("div", "seg", top);
+    var views = [text("year"), text("all")].map(function(label, i){
+      var b = el("button", "", seg, label);
+      b.type = "button";
+      b.addEventListener("click", function(){ all = i === 1; layout(); });
+      return b;
+    });
+    var more = el("a", "knob", top);
+    more.href = "achievements.html";
+    more.setAttribute("aria-label", text("more"));
+    more.title = text("more");
+    icon("arrow-up-right", more);
+
+    // big number
+    var head = el("div", "cal-head", cal);
+    var num = el("span", "cal-num", head);
+    num.setAttribute("aria-hidden", "true");
+    var when = el("div", "cal-when", head);
+    var whenTitle = el("b", "", when);
+    el("span", "", when, text("caption"));
+
+    // months
+    var well = el("div", "cal-well", cal);
+    var letters = el("div", "cal-letters", well);
+    letters.setAttribute("aria-hidden", "true");
+    el("span", "", letters);
+    months.forEach(function(m){ el("span", "", letters, m.charAt(0)); });
+    var rows = el("div", "cal-rows", well);
+    el("span", "cal-thumb", rows);
+    var years = {}, cells = {};
+    for(var y = firstYear; y <= lastYear; y++) addYear(y);
+
+    function addYear(y){
+      var row = years[y] = el("div", "cal-year", rows);
+      row.setAttribute("role", "group");
+      row.setAttribute("aria-label", y);
+      el("span", "", row, y);
+      months.forEach(function(name, m){
+        var n = entries.filter(function(en){ return en.year === y && en.month === m; }).length;
+        var b = cells[y + "-" + m] = el("button", "cal-month" + (n ? " has-entry" : ""), row, m + 1);
+        b.type = "button";
+        b.setAttribute("aria-label", name + " " + y + (n ? " (" + n + ")" : ""));
+        if(n){ b.setAttribute("data-n", Math.min(n, 3)); el("i", "", b); }
+        b.addEventListener("click", function(){ choose(y, m); });
+      });
+    }
+
+    // entry and the button that steps through all of them
+    var foot = el("div", "cal-foot", cal);
+    var slot = el("div", "cal-slot", foot);
+    slot.setAttribute("aria-live", "polite");
+    var next = el("button", "knob knob-accent", foot);
+    next.type = "button";
+    next.setAttribute("aria-label", text("next"));
+    next.title = text("next");
+    icon("arrow-right", next);
+    next.addEventListener("click", function(){
+      var i = current + 1;
+      if(current === -1){                        // from an empty month: the first entry after it
+        i = entries.findIndex(function(en){ return en.year * 12 + en.month > year * 12 + month; });
+        if(i === -1) i = 0;
+      }
+      go(i % entries.length);
+    });
+
+    function choose(y, m){
+      var i = entries.findIndex(function(en){ return en.year === y && en.month === m; });
+      var same = y === year && m === month;
+      if(same && current !== -1){                // pressed again: the next entry of that month
+        var after = entries[current + 1];
+        i = after && after.year === y && after.month === m ? current + 1 : i;
+      }
+      if(same && i === current) return;
+      current = i; year = y; month = m;
+      layout(); show(!same);
+    }
+    function go(i){
+      var same = entries[i].year === year && entries[i].month === month;
+      current = i; year = entries[i].year; month = entries[i].month;
+      layout(); show(!same);
+    }
+
+    // fade the old value up and out, bring the new one in from below
+    var timers = new Map();
+    function swap(node, change){
+      clearTimeout(timers.get(node));
+      if(reduceMotion.matches){ change(); return; }
+      node.classList.add("is-out");
+      timers.set(node, setTimeout(function(){
+        change();
+        node.classList.remove("is-out");
+        node.classList.add("is-in");
+        void node.offsetWidth;
+        node.classList.remove("is-in");
+      }, 170));
+    }
+
+    function fillEntry(){
+      var en = entries[current];
+      slot.textContent = "";
+      if(!en){ return el("p", "cal-entry is-empty", slot, text("empty")); }
+      var a = el("a", "cal-entry", slot);
+      a.href = en.href;
+      el("span", "day", a, en.day);
+      var what = el("span", "what", a);
+      el("b", "", what, en.title);
+      el("span", "", what, en.note);
+      return a;
+    }
+    function fillHead(){
+      num.textContent = month + 1;
+      whenTitle.textContent = months[month] + " " + year;
+    }
+    function show(monthChanged){
+      if(monthChanged){
+        swap(num, fillHead);
+        swap(whenTitle, function(){});
+      }
+      var old = slot.firstChild;
+      clearTimeout(timers.get(slot));
+      if(reduceMotion.matches){ fillEntry(); return; }
+      old.classList.add("is-out");
+      timers.set(slot, setTimeout(function(){
+        var fresh = fillEntry();
+        fresh.classList.add("is-in");
+        void fresh.offsetWidth;
+        fresh.classList.remove("is-in");
+      }, 170));
+    }
+
+    function layout(){
+      cal.classList.toggle("is-all", all);
+      seg.setAttribute("data-on", all ? 1 : 0);
+      views.forEach(function(b, i){ b.setAttribute("aria-pressed", String((i === 1) === all)); });
+      Object.keys(years).forEach(function(y){ years[y].classList.toggle("is-hidden", !all && +y !== year); });
+      rows.style.setProperty("--r", all ? year - firstYear : 0);
+      rows.style.setProperty("--c", month);
+      Object.keys(cells).forEach(function(k){
+        var on = k === year + "-" + month;
+        cells[k].setAttribute("aria-pressed", String(on));
+        cells[k].tabIndex = on ? 0 : -1;         // one tab stop; arrow keys move inside
+      });
+    }
+
+    rows.addEventListener("keydown", function(ev){
+      var step = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -12, ArrowDown: 12 }[ev.key];
+      if(!step) return;
+      ev.preventDefault();
+      var t = year * 12 + month + step;
+      if(t < firstYear * 12 || t > lastYear * 12 + 11) return;
+      choose(Math.floor(t / 12), t % 12);
+      cells[year + "-" + month].focus({ preventScroll: true });
+    });
+
+    fillHead(); fillEntry(); layout();
+  });
+
   /* ---------------- Lightbox ---------------- */
   var lightbox = document.getElementById("lightbox");
   if(!lightbox) return;
