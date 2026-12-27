@@ -23,5 +23,6 @@ This writes a copy of the site to `.preview/`. It is never published.
 - Source: `[@evans]`. The name must exist under `sources` in `guide.json`. Numbers are added automatically.
 - Photo: `![description](photo-name "Caption")`. The name must exist in `images.json`, which holds the author and licence.
 - Boxes start with `:::answer`, `:::urgent Title` or `:::myth Claim` and end with `:::`
+- An `:::urgent` box always appears at the very end of the page, wherever it is written in the text
 
 Rules: every medical number needs a source, no brand names of medicines, no prices, no patient photos without written consent.

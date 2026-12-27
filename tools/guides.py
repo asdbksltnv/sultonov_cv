@@ -45,7 +45,7 @@ UI = {
         meta="Ortopediya boʻyicha bemorlar uchun qoʻllanmalar",
         desc="Tizza ogʻrigʻi, bel churrasi va ortopedik operatsiyalar haqida oddiy tilda, ilmiy manbalarga asoslangan qoʻllanmalar. Afsonalar va haqiqat.",
         sub="Tizza, bel va operatsiyalar haqida oddiy tilda. Har bir raqam ilmiy manbaga tayanadi.",
-        all="Barcha qoʻllanmalar", read="Oʻqish", contents="Mundarija", sources="Manbalar", photos="Suratlar", photo="Surat",
+        all="Barcha qoʻllanmalar", read="Oʻqish", sources="Manbalar", photos="Suratlar", photo="Surat",
         changed="tahrirlangan", domain="umumiy mulk",
         by="Muallif", role="Akfa Medline University Hospital, Toshkent",
         reviewed="Tibbiy tekshiruv", updated="Yangilangan", minutes="%d daqiqalik oʻqish",
@@ -59,7 +59,7 @@ UI = {
         meta="Памятки для пациентов по ортопедии",
         desc="Боль в колене, грыжа поясничного отдела и ортопедические операции простым языком и со ссылками на исследования. Мифы и факты.",
         sub="О коленях, спине и операциях простым языком. За каждой цифрой стоит научный источник.",
-        all="Все памятки", read="Читать", contents="Содержание", sources="Источники", photos="Фотографии", photo="Фото",
+        all="Все памятки", read="Читать", sources="Источники", photos="Фотографии", photo="Фото",
         changed="изменено", domain="общественное достояние",
         by="Автор", role="Akfa Medline University Hospital, Ташкент",
         reviewed="Медицинская проверка", updated="Обновлено", minutes="%d мин чтения",
@@ -124,7 +124,7 @@ class Text:
     def __init__(self, guide, lang, images):
         self.g, self.lang, self.images = guide, lang, images
         self.ui = UI[lang]
-        self.cited, self.used, self.toc = [], [], []
+        self.cited, self.used, self.headings, self.urgent = [], [], 0, []
 
     def inline(self, text):
         def cite(m):
@@ -161,9 +161,8 @@ class Text:
                 if im["license_url"] else e(name))
 
     def heading(self, text):
-        n = len(self.toc) + 1
-        self.toc.append((n, text))
-        return '<h2 class="heading-5" id="q%d">%s</h2>' % (n, e(text))
+        self.headings += 1
+        return '<h2 class="heading-5" id="q%d">%s</h2>' % (self.headings, e(text))
 
     def table(self, lines):
         rows = [[c.strip() for c in l.strip().strip("|").split("|")] for l in lines]
@@ -177,8 +176,9 @@ class Text:
     def box(self, kind, title, inner):
         if kind == "answer":
             return '<div class="guide-box guide-answer">%s</div>' % self.blocks(inner)
-        if kind == "urgent":
-            return ('<aside class="guide-box guide-urgent"><p class="title-1">%s</p>%s</aside>' % (e(title), self.blocks(inner)))
+        if kind == "urgent":  # shown at the very end of the page, see warnings()
+            self.urgent.append((title, inner))
+            return ""
         if kind == "myth":
             return ('<section class="guide-myth"><h3 class="title-1"><span class="badge badge-muted">%s</span>%s</h3>'
                     '<div class="guide-fact"><span class="badge">%s</span>%s</div></section>'
@@ -214,6 +214,11 @@ class Text:
             if i + 3 < len(parts):
                 out.append(self.box(parts[i + 1], parts[i + 2].strip(), parts[i + 3]))
         return "\n".join(out)
+
+    def warnings(self):
+        """The urgent boxes. Call after the body, so sources are numbered in reading order."""
+        return "\n".join('<aside class="guide-box guide-urgent"><p class="title-1">%s</p>%s</aside>' % (e(title), self.blocks(inner))
+                         for title, inner in self.urgent)
 
     def sources(self):
         items = []
@@ -313,6 +318,7 @@ def render(g, lang, guides, images):
     ui, v = UI[lang], g["v"][lang]
     t = Text(g, lang, images)
     body = t.blocks(v["body"])
+    warnings = t.warnings()
     own = path(g, lang)
     url = BASE + own
     paths = [(l, path(g, l)) for l in LANGS if l in g["v"]]
@@ -332,17 +338,13 @@ def render(g, lang, guides, images):
     }
     if reviewer:
         article["mainEntityOfPage"].update(lastReviewed=g["reviewed_on"], reviewedBy={"@type": "Person", "name": reviewer["name"]})
-    minutes = max(1, round(len(re.sub(r"<[^>]+>", " ", body).split()) / 170))
+    minutes = max(1, round(len(re.sub(r"<[^>]+>", " ", body + warnings).split()) / 170))
     byline = '<a class="text-link" href="../about.html" rel="author">%s</a>, %s' % (e(AUTHOR[lang]), e(ui["role"]))
     rows = [(ui["by"], byline)]
     if reviewer:
         rows.append((ui["reviewed"], "%s, %s" % (e(reviewer["name"]), e(reviewer["role"][lang]))))
     rows.append((ui["updated"], '%s · %s' % (blog.date_el(g["updated"], lang), e(ui["minutes"] % minutes))))
     info = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % r for r in rows)
-    toc = "".join('<li><a href="#q%d">%s</a></li>' % (n, e(h)) for n, h in t.toc)
-    toc = ('<nav class="guide-toc" aria-label="%s"><p class="title-3">%s</p><ol class="body-6">%s</ol></nav>\n'
-           % (e(ui["contents"]), e(ui["contents"]), toc))
-    body = body.replace('<h2 class="heading-5" id="q1">', toc + '<h2 class="heading-5" id="q1">', 1)  # the short answer comes first
     rel = [x for k in g.get("related", []) for x in guides if x["key"] == k and lang in x["v"]]
     related = ""
     if rel:
@@ -367,6 +369,7 @@ def render(g, lang, guides, images):
       {t.sources()}
       <h2 class="title-1">{e(ui['photos'])}</h2>
       {t.credits()}
+      {warnings}
     </div>
     <footer class="post-footer container-narrow">
       <div class="post-actions">
