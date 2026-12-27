@@ -1,0 +1,102 @@
+{
+ "draft": false,
+ "order": 6,
+ "published": "2026-12-27",
+ "updated": "2026-12-27",
+ "reviewed_by": null,
+ "reviewed_on": null,
+ "about": {
+  "type": "MedicalProcedure"
+ },
+ "cover": "arthroscopy-theatre",
+ "related": [
+  "tizza-ogrigi",
+  "tizza-endoprotezi"
+ ],
+ "sources": {
+  "nhsarth": {
+   "cite": "NHS. Arthroscopy.",
+   "url": "https://www.nhs.uk/tests-and-treatments/arthroscopy/"
+  },
+  "oconnor": {
+   "cite": "O'Connor D, et al. Arthroscopic surgery for degenerative knee disease. Cochrane Database Syst Rev. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35238404/"
+  },
+  "nhsmen": {
+   "cite": "NHS. Meniscus tear (knee cartilage damage).",
+   "url": "https://www.nhs.uk/conditions/meniscus-tear/"
+  },
+  "nhsdvt": {
+   "cite": "NHS. DVT (deep vein thrombosis).",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  },
+  "aaosart": {
+   "cite": "American Academy of Orthopaedic Surgeons, OrthoInfo. Knee arthroscopy.",
+   "url": "https://orthoinfo.aaos.org/en/treatment/knee-arthroscopy/"
+  },
+  "lubbers": {
+   "cite": "Lübbers C, Siebert WE. Holmium:YAG-laser-assisted arthroscopy versus conventional methods for treatment of the knee. Knee Surg Sports Traumatol Arthrosc. 1997.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9335029/"
+  },
+  "yakin": {
+   "cite": "Yakin DE, Rogers VP. Conventional instrument vs. laser-assisted arthroscopic meniscectomy. Lasers Surg Med. 1999.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10602136/"
+  },
+  "bonutti": {
+   "cite": "Bonutti PM, et al. Osteonecrosis of the knee after laser or radiofrequency-assisted arthroscopy. J Bone Joint Surg Am. 2006.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17079370/"
+  },
+  "aaosmen": {
+   "cite": "American Academy of Orthopaedic Surgeons, OrthoInfo. Meniscus tears.",
+   "url": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/"
+  },
+  "skou": {
+   "cite": "Skou ST, et al. Early surgery or exercise and education for meniscal tears in young adults. NEJM Evid. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38319181/"
+  },
+  "frobell": {
+   "cite": "Frobell RB, et al. A randomized trial of treatment for acute anterior cruciate ligament tears. N Engl J Med. 2010.",
+   "url": "https://doi.org/10.1056/NEJMoa0907797"
+  },
+  "reijman": {
+   "cite": "Reijman M, et al. Early surgical reconstruction versus rehabilitation with elective delayed reconstruction for anterior cruciate ligament rupture: COMPARE trial. BMJ. 2021.",
+   "url": "https://doi.org/10.1136/bmj.n375"
+  },
+  "beaufils": {
+   "cite": "Beaufils P, et al. Surgical management of degenerative meniscus lesions: the 2016 ESSKA meniscus consensus. Knee Surg Sports Traumatol Arthrosc. 2017.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28210788/"
+  },
+  "niceoa": {
+   "cite": "NICE guideline NG226. Osteoarthritis in over 16s: diagnosis and management. 2022.",
+   "url": "https://www.nice.org.uk/guidance/ng226"
+  },
+  "sihvonen": {
+   "cite": "Sihvonen R, et al. Arthroscopic partial meniscectomy versus sham surgery for a degenerative meniscal tear. N Engl J Med. 2013.",
+   "url": "https://doi.org/10.1056/NEJMoa1305189"
+  },
+  "moseley": {
+   "cite": "Moseley JB, et al. A controlled trial of arthroscopic surgery for osteoarthritis of the knee. N Engl J Med. 2002.",
+   "url": "https://doi.org/10.1056/NEJMoa013259"
+  },
+  "abram": {
+   "cite": "Abram SGF, et al. Adverse outcomes after arthroscopic partial meniscectomy: a study of 700 000 procedures in England. Lancet. 2018.",
+   "url": "https://doi.org/10.1016/S0140-6736(18)31771-9"
+  },
+  "perrotta": {
+   "cite": "Perrotta C, et al. Interventions for preventing venous thromboembolism in adults undergoing knee arthroscopy. Cochrane Database Syst Rev. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35993965/"
+  },
+  "culvenor": {
+   "cite": "Culvenor AG, et al. Prevalence of knee osteoarthritis features on MRI in asymptomatic uninjured adults. Br J Sports Med. 2019.",
+   "url": "https://doi.org/10.1136/bjsports-2018-099257"
+  },
+  "englund": {
+   "cite": "Englund M, et al. Incidental meniscal findings on knee MRI in middle-aged and elderly persons. N Engl J Med. 2008.",
+   "url": "https://doi.org/10.1056/NEJMoa0800777"
+  },
+  "mcdevitt": {
+   "cite": "McDevitt JW, et al. Meniscal repair is associated with lower conversion to total knee arthroplasty compared with partial meniscectomy. Arthroscopy. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085326/"
+  }
+ }
+}

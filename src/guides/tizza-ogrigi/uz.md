@@ -74,8 +74,8 @@ Hassa oddiy va arzon yordamchi [@niceoa]. Uni ogʻriyotgan tizzaning **qarama-qa
 | Ukol | Tadqiqotlar nima deydi |
 |---|---|
 | Gormonli ukol (kortikosteroid) | Ogʻriqni 2–10 haftaga kamaytiradi [@niceoa]. Ikki yil davomida har 3 oyda qilinganda togʻay koʻproq yupqalashgan [@mcalindon] |
-| Gialuron kislotasi («suyuq protez») | Soxta ukoldan farqi 100 balldan 2 ball, yaʼni sezilmaydi. Jiddiy nojoʻya taʼsir koʻproq [@pereira] |
-| PRP (oʻz qoningizdan plazma) | Yengil va oʻrta artrozda bir yildan keyin tuzli suv ukolidan farq qilmagan [@bennell] |
+| [Gialuron kislotasi («yogʻ», «suyuq protez»)](tizzaga-yog-quyish-gialuron.html) | Soxta ukoldan farqi 100 balldan 2 ball, yaʼni sezilmaydi. Jiddiy nojoʻya taʼsir koʻproq [@pereira] |
+| [PRP (oʻz qoningizdan plazma)](tizzaga-plazma-quyish-prp.html) | Yengil va oʻrta artrozda bir yildan keyin tuzli suv ukolidan farq qilmagan [@bennell] |
 
 Koʻp pul toʻlashdan oldin shifokordan soʻrang: «Bu ukolning menga foydasi qaysi tadqiqotda koʻrsatilgan?»
 
@@ -83,7 +83,7 @@ Koʻp pul toʻlashdan oldin shifokordan soʻrang: «Bu ukolning menga foydasi qa
 
 Mashq, ozish va dorilar yordam bermasa va ogʻriq hayotingizni cheklab qoʻysa, [tizza boʻgʻimini almashtirish](tizza-endoprotezi.html) haqida gaplashish vaqti keladi [@niceoa].
 
-Artrozda tizzani artroskopiya bilan «yuvish» yoki «tozalash» esa deyarli hech bir bemorga tavsiya etilmaydi [@siemieniuk]. Uzoq muddatda u oddiy davolashdan ustun chiqmagan [@brignardello].
+Artrozda tizzani [artroskopiya («lazer» operatsiya)](tizza-artroskopiyasi.html) bilan «yuvish» yoki «tozalash» esa deyarli hech bir bemorga tavsiya etilmaydi [@siemieniuk]. Uzoq muddatda u oddiy davolashdan ustun chiqmagan [@brignardello].
 
 ## Tizza haqida 7 ta afsona
 

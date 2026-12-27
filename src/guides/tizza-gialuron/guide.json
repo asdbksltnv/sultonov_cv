@@ -1,0 +1,82 @@
+{
+ "draft": false,
+ "order": 4,
+ "published": "2026-12-27",
+ "updated": "2026-12-27",
+ "reviewed_by": null,
+ "reviewed_on": null,
+ "about": {
+  "type": "MedicalProcedure"
+ },
+ "cover": "knee-injection",
+ "related": [
+  "tizza-ogrigi",
+  "tizza-prp"
+ ],
+ "sources": {
+  "pereira": {
+   "cite": "Pereira TV, et al. Viscosupplementation for knee osteoarthritis: systematic review and meta-analysis. BMJ. 2022.",
+   "url": "https://doi.org/10.1136/bmj-2022-069722"
+  },
+  "aaosha": {
+   "cite": "American Academy of Orthopaedic Surgeons, OrthoInfo. Viscosupplementation treatment for knee arthritis.",
+   "url": "https://orthoinfo.aaos.org/en/treatment/viscosupplementation-treatment-for-knee-arthritis/"
+  },
+  "mskcc": {
+   "cite": "Memorial Sloan Kettering Cancer Center. About hyaluronate injections in your knee.",
+   "url": "https://www.mskcc.org/cancer-care/patient-education/about-hyaluronate-injections-your-knee"
+  },
+  "sedrak": {
+   "cite": "Sedrak P, et al. Differential characteristics and management of pseudoseptic arthritis following hyaluronic acid injection: a systematic review. J ISAKOS. 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33832983/"
+  },
+  "arthuk": {
+   "cite": "Arthritis UK. Hyaluronan injections.",
+   "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/hyaluronan-injections/"
+  },
+  "pereira25": {
+   "cite": "Pereira TV, et al. Effectiveness and safety of intra-articular interventions for knee and hip osteoarthritis based on large randomized trials: a network meta-analysis. Osteoarthritis Cartilage. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39265924/"
+  },
+  "bannuru": {
+   "cite": "Bannuru RR, et al. Therapeutic trajectory following intra-articular hyaluronic acid injection in knee osteoarthritis: meta-analysis. Osteoarthritis Cartilage. 2011.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21443958/"
+  },
+  "niceoa": {
+   "cite": "NICE guideline NG226. Osteoarthritis in over 16s: diagnosis and management. 2022.",
+   "url": "https://www.nice.org.uk/guidance/ng226"
+  },
+  "oarsi": {
+   "cite": "Bannuru RR, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. Osteoarthritis Cartilage. 2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31278997/"
+  },
+  "previtali": {
+   "cite": "Previtali D, et al. The long-lasting effects of “placebo injections” in knee osteoarthritis: a meta-analysis. Cartilage. 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32186401/"
+  },
+  "li": {
+   "cite": "Li YF, et al. Platelet-rich plasma is more effective than hyaluronic acid injections for osteoarthritis of the knee: a meta-analysis based on randomized, double-blind trials. Arthroscopy. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40681006/"
+  },
+  "vidal": {
+   "cite": "Vidal F, et al. Intra-articular procedures and associated septic arthritis: a mini-review. Infect Dis Now. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39798919/"
+  },
+  "liao": {
+   "cite": "Liao GY, et al. Intra-articular injection into a nonoperative joint within 90 days before total knee arthroplasty is associated with increased revision. J Arthroplasty. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43057490/"
+  },
+  "kurtz": {
+   "cite": "Kurtz SM, et al. Intra-articular corticosteroid or hyaluronic acid injections and periprosthetic joint infection risk following total knee arthroplasty. J Knee Surg. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33389729/"
+  },
+  "park": {
+   "cite": "Park JG, et al. Association between intra-articular hyaluronic acid injections in delaying total knee arthroplasty. BMC Musculoskelet Disord. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39232733/"
+  },
+  "lawford": {
+   "cite": "Lawford BJ, et al. Exercise for osteoarthritis of the knee. Cochrane Database Syst Rev. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39625083/"
+  }
+ }
+}

@@ -109,5 +109,95 @@
    "https://commons.wikimedia.org/wiki/File:Navy_doctors_from_USNS_Mercy_perform_joint_replacement_surgery_in_Vietnam_during_Pacific_Partnership_2015_150818-N-UQ938-107.jpg"
   ],
   "changed": false
+ },
+ "blood-tubes": {
+  "file": "blood-tubes.jpg",
+  "author": "Kevin Dunkleberger, U.S. Air Force",
+  "license": "Public domain",
+  "license_url": "",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:378th_EMDS_hosts_Walking_Blood_Bank_Pre-screening_(9006793).jpg"
+  ],
+  "changed": false
+ },
+ "prp-prep": {
+  "file": "prp-prep.jpg",
+  "author": "Winrad1971",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:PRP_seperated_from_serum.JPG"
+  ],
+  "changed": true
+ },
+ "knee-injection": {
+  "file": "knee-injection.jpg",
+  "author": "Derek Gutierrez, U.S. Air National Guard",
+  "license": "Public domain",
+  "license_url": "",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:149th_Med_Group_MFAT_(8541550).jpg"
+  ],
+  "changed": false
+ },
+ "joint-fluid": {
+  "file": "joint-fluid.jpg",
+  "author": "James Heilman, MD",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Joint_Fluid.JPG"
+  ],
+  "changed": true
+ },
+ "arthroscopy-theatre": {
+  "file": "arthroscopy-theatre.jpg",
+  "author": "Ligamentaxis",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Kniegelenksarthroskopie.jpg"
+  ],
+  "changed": false
+ },
+ "arthroscopy-knee": {
+  "file": "arthroscopy-knee.jpg",
+  "author": "Ligamentaxis",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Arthroskopie.jpg"
+  ],
+  "changed": false
+ },
+ "arthroscopy-scars": {
+  "file": "arthroscopy-scars.jpg",
+  "author": "Tim1965",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Typical_arthroscopic_surgery_incisions_-_knee.JPG"
+  ],
+  "changed": false
+ },
+ "arthroscopy-view": {
+  "file": "arthroscopy-view.jpg",
+  "author": "Arthroscopist",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:Normal_medial_meniscus.jpg"
+  ],
+  "changed": false
+ },
+ "meniscus-mri": {
+  "file": "meniscus-mri.jpg",
+  "author": "Ciernik M",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": [
+   "https://commons.wikimedia.org/wiki/File:MRI_meniscus_tear.jpg"
+  ],
+  "changed": false
  }
 }

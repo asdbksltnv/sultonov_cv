@@ -525,8 +525,8 @@ SAME = re.compile(
 
 
 PATIENT_TEXT = {
-    "uz": ("Bemorlarga", "Bel churrasi, tizza ogʻrigʻi va tizza endoprotezi haqida oddiy tilda. Afsonalar va haqiqat."),
-    "ru": ("Пациентам", "Грыжа поясницы, боль в колене и замена сустава простым языком. Мифы и факты."),
+    "uz": ("Bemorlarga", "Bel churrasi, tizza ogʻrigʻi, tizzaga ukollar va operatsiyalar haqida oddiy tilda. Afsonalar va haqiqat."),
+    "ru": ("Пациентам", "Грыжа поясницы, боль в колене, уколы и операции простым языком. Мифы и факты."),
 }
 PATIENT_CARD = (
     '        <li class="reveal page-link-wide"><a class="card page-link page-link-feature page-link-photo" href="%s">'

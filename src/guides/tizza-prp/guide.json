@@ -1,0 +1,122 @@
+{
+ "draft": false,
+ "order": 5,
+ "published": "2026-12-27",
+ "updated": "2026-12-27",
+ "reviewed_by": null,
+ "reviewed_on": null,
+ "about": {
+  "type": "MedicalProcedure"
+ },
+ "cover": "blood-tubes",
+ "related": [
+  "tizza-gialuron",
+  "tizza-ogrigi"
+ ],
+ "sources": {
+  "auroux": {
+   "cite": "Auroux M, et al. Efficacy of intra-articular platelet-rich plasma compared with placebo in knee osteoarthritis: a systematic review and meta-analysis. Joint Bone Spine. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40653151/"
+  },
+  "bennell": {
+   "cite": "Bennell KL, et al. Effect of intra-articular platelet-rich plasma vs placebo injection: the RESTORE randomized clinical trial. JAMA. 2021.",
+   "url": "https://doi.org/10.1001/jama.2021.19415"
+  },
+  "pasq": {
+   "cite": "Pasqualotto E, et al. Platelet-rich plasma for knee osteoarthritis: a systematic review and meta-analysis of structural outcomes. Arch Orthop Trauma Surg. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42918921/"
+  },
+  "nhsknee": {
+   "cite": "NHS. Knee pain.",
+   "url": "https://www.nhs.uk/conditions/knee-pain/"
+  },
+  "vidal": {
+   "cite": "Vidal F, et al. Intra-articular procedures and associated septic arthritis: a mini-review. Infect Dis Now. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39798919/"
+  },
+  "gupta": {
+   "cite": "Gupta S, et al. Evidence-based indications of platelet-rich plasma therapy. Expert Rev Hematol. 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33275468/"
+  },
+  "rnoh": {
+   "cite": "Royal National Orthopaedic Hospital, NHS. Platelet rich plasma (PRP) blood injection: a patient's guide.",
+   "url": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/platelet-rich-plasma-prp-blood-injection-patients-guide"
+  },
+  "andia": {
+   "cite": "Andia I, et al. Stromal vascular fraction technologies and clinical applications. Expert Opin Biol Ther. 2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31544555/"
+  },
+  "kushida": {
+   "cite": "Kushida S, et al. Platelet and growth factor concentrations in activated platelet-rich plasma: a comparison of seven commercial separation systems. J Artif Organs. 2014.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24748436/"
+  },
+  "li": {
+   "cite": "Li YF, et al. Platelet-rich plasma is more effective than hyaluronic acid injections for osteoarthritis of the knee: a meta-analysis based on randomized, double-blind trials. Arthroscopy. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40681006/"
+  },
+  "laver": {
+   "cite": "Laver L, et al. The use of injectable orthobiologics for knee osteoarthritis: a European ESSKA-ORBIT consensus. Knee Surg Sports Traumatol Arthrosc. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38436492/"
+  },
+  "niceprp": {
+   "cite": "NICE HealthTech guidance HTG497. Platelet-rich plasma injections for knee osteoarthritis. 2019.",
+   "url": "https://www.nice.org.uk/guidance/htg497"
+  },
+  "karj": {
+   "cite": "Karjalainen TV, et al. Autologous blood and platelet-rich plasma injection therapy for lateral elbow pain. Cochrane Database Syst Rev. 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34590307/"
+  },
+  "kearney": {
+   "cite": "Kearney RS, et al. Effect of platelet-rich plasma injection vs sham injection in chronic midportion Achilles tendinopathy. JAMA. 2021.",
+   "url": "https://doi.org/10.1001/jama.2021.6986"
+  },
+  "herber": {
+   "cite": "Herber A, et al. Platelet rich plasma therapy versus other modalities for treatment of plantar fasciitis: a systematic review and meta-analysis. Foot Ankle Surg. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38395675/"
+  },
+  "whittle": {
+   "cite": "Whittle SL, et al. Stem cell injections for osteoarthritis of the knee. Cochrane Database Syst Rev. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40169165/"
+  },
+  "mautner": {
+   "cite": "Mautner K, et al. Cell-based versus corticosteroid injections for knee pain in osteoarthritis: a randomized phase 3 trial. Nat Med. 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37919438/"
+  },
+  "fda": {
+   "cite": "U.S. Food and Drug Administration. Important patient and consumer information about regenerative medicine therapies.",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/important-patient-and-consumer-information-about-regenerative-medicine-therapies"
+  },
+  "hartnett": {
+   "cite": "Hartnett KP, et al. Bacterial infections among patients treated with umbilical cord blood-derived products marketed as stem cell therapies. JAMA Netw Open. 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34618037/"
+  },
+  "nakagawa": {
+   "cite": "Nakagawa HF, et al. Adverse events and safety of intra-articular platelet-rich plasma injections for knee osteoarthritis: a systematic review and meta-analysis. PM R. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42101047/"
+  },
+  "fucaloro": {
+   "cite": "Fucaloro SP, et al. Complications of platelet-rich plasma injections for knee osteoarthritis: a meta-analysis of randomized trials. Arthroscopy. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40409439/"
+  },
+  "ramkumar": {
+   "cite": "Ramkumar PN, et al. Cellular therapy injections in today's orthopedic market: a social media analysis. Cytotherapy. 2017.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28916228/"
+  },
+  "previtali": {
+   "cite": "Previtali D, et al. The long-lasting effects of “placebo injections” in knee osteoarthritis: a meta-analysis. Cartilage. 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32186401/"
+  },
+  "lawford": {
+   "cite": "Lawford BJ, et al. Exercise for osteoarthritis of the knee. Cochrane Database Syst Rev. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39625083/"
+  },
+  "pereira": {
+   "cite": "Pereira TV, et al. Viscosupplementation for knee osteoarthritis: systematic review and meta-analysis. BMJ. 2022.",
+   "url": "https://doi.org/10.1136/bmj-2022-069722"
+  },
+  "aaosprp": {
+   "cite": "American Academy of Orthopaedic Surgeons, OrthoInfo. Platelet-rich plasma (PRP).",
+   "url": "https://orthoinfo.aaos.org/en/treatment/platelet-rich-plasma-prp/"
+  }
+ }
+}
