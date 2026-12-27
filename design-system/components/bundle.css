@@ -363,35 +363,40 @@ body.menu-open{ overflow: hidden; }
   box-shadow: var(--glow);
 }
 
-/* Photo in a raised frame, workplace beside it */
-.portrait{
-  display: flex;
+/* Hero: text on the left, portrait in a raised ring with a recessed well */
+.hero-split{
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(260px, 31vw, 400px);
   align-items: center;
-  gap: var(--s-300);
-  margin-bottom: var(--s-400);
+  gap: var(--s-600);
 }
-.portrait-frame{
-  flex: none;
-  padding: var(--s-75);
+.hero-text{ grid-area: 1 / 1; }
+.portrait{
+  grid-area: 1 / 2;
+  aspect-ratio: 1;
+  padding: 18px;
   border: 1px solid var(--edge);
-  border-radius: 28px;
+  border-radius: var(--r-full);
   background: var(--face);
-  box-shadow: var(--raise);
+  box-shadow: var(--raise-lg);
 }
 .portrait img{
-  width: 104px;
-  height: 120px;
-  border-radius: 20px; /* 28 outer − 8 gap */
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--r-full);
+  background: var(--face-well);
+  box-shadow: var(--press);
   object-fit: cover;
-  object-position: 50% 0;
 }
-.portrait figcaption{
+.hero-place{
   display: flex;
   align-items: center;
   gap: var(--s-75);
+  margin-bottom: var(--s-300);
   color: var(--text-secondary);
 }
-.portrait figcaption .icon{ color: var(--mark-accent); }
+.hero-place .icon{ flex: none; color: var(--mark-accent); }
 
 /* Key facts: one raised card with large light figures */
 .facts{
@@ -1158,8 +1163,9 @@ section[id]{ scroll-margin-top: var(--s-800); }
   .hero{ padding-top: calc(var(--s-900) + var(--s-200)); padding-bottom: var(--s-600); }
   .hero-title{ font: var(--heading-3); }
   .hero-sub{ font: var(--body-3); margin-top: var(--s-200); }
-  .portrait{ gap: var(--s-200); margin-bottom: var(--s-300); }
-  .portrait img{ width: 84px; height: 96px; }
+  .hero-split{ display: block; }
+  .portrait{ width: 200px; padding: 10px; margin-bottom: var(--s-300); }
+  .hero-place{ margin-bottom: var(--s-200); }
   .facts{ grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--s-500); }
   .facts{ padding: var(--s-100); border-radius: 28px; }
   .facts > div{ padding: var(--s-100); }

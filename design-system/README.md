@@ -60,7 +60,7 @@ Every surface is the same colour as the page. Depth, not colour or lines, tells 
 - In print the shadows and faces go.
 
 ### Imagery
-- Real photographs from clinical work, conferences and graduation. Gallery tiles are 4:3, post covers 16:10 (4:3 on the featured post). The hero portrait is small, 104×120 in a raised frame, cropped from the top (`object-position: 50% 0`).
+- Real photographs from clinical work, conferences and graduation. Gallery tiles are 4:3, post covers 16:10 (4:3 on the featured post). The hero portrait is a background-free cut-out in a round recessed well with a raised ring, up to 400px wide (200px on phones).
 - Certificates are documents: show the whole page on white with `object-fit: contain`, never cropped.
 - Photos open in the lightbox with a caption that names the event and place.
 
