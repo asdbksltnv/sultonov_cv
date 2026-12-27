@@ -515,7 +515,7 @@ MONTH_RE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?=( 
 
 # Text that is the same in every language (names, acronyms, titles)
 SAME = re.compile(
-    r"^(Asadbek Sultonov|Asadbek|Sultonov|English|I|III|AS|EN|UZ|RU|Python|NumPy|SciPy|Pandas|ePoster|AAHKS 2026|"
+    r"^(Asadbek Sultonov|Asadbek|Sultonov|LinkedIn|English|I|III|AS|EN|UZ|RU|Python|NumPy|SciPy|Pandas|ePoster|AAHKS 2026|"
     r"Harvard Business Case Competition|AKFA MEDINNOVA Expo 2023|Central Asian University|"
     r"Medicine of the Future 2024|Healthcare of the Future|CAU Tech Summit '25|USMLE Step 1|"
     r"Biomedical Materials & Devices|American Heart Association|Cleveland Clinic|“Oddiy Talaba”|3D Anatomiya Laboratoriyasi|asadbeksltnv90@gmail\.com|DOI .*|"
