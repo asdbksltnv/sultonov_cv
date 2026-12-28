@@ -26,13 +26,13 @@ OG_IMAGE_ALT = "Asadbek Sultonov logo: a letter A formed by a knee joint, with t
 # Order = order in the menu and in the previous/next links.
 PAGES = [
     dict(file="index.html", key="home", name="Home",
-         title="Asadbek Sultonov · Orthopedic surgery resident and clinical AI researcher",
-         desc="Asadbek Sultonov, PGY2 orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, researching bone regeneration and AI for knee osteoarthritis.",
+         title="Asadbek Sultonov · Orthopedic surgery resident in Tashkent, Uzbekistan",
+         desc="Asadbek Sultonov, MD, orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, Uzbekistan. Joint replacement, arthroscopy, trauma and research.",
          og_desc="PGY2 orthopedic surgery resident at Akfa Medline University Hospital. Clinical work, applied AI research, publications and awards.",
          og_type="profile"),
     dict(file="about.html", key="about", name="About",
-         title="About Asadbek Sultonov · Orthopedic surgery resident in Tashkent",
-         desc="Asadbek Sultonov, PGY2 orthopedic surgery resident at Akfa Medline University Hospital in Tashkent: trauma, arthroplasty, arthroscopy and clinical AI."),
+         title="About Asadbek Sultonov · Orthopedic resident doctor in Tashkent, from Andijan",
+         desc="Asadbek Sultonov, MD, orthopedic surgery resident in Tashkent who grew up in Andijan, Uzbekistan. Trauma, joint replacement, arthroscopy and clinical AI."),
     dict(file="experience.html", key="experience", name="Experience",
          title="Clinical experience · Asadbek Sultonov",
          desc="The clinical and professional path of Asadbek Sultonov: orthopedic surgery residency and research at Akfa Medline, teaching, and earlier clinical roles since 2019."),
@@ -50,8 +50,8 @@ PAGES = [
          title="Projects · Asadbek Sultonov",
          desc="Software by Asadbek Sultonov, including 3D Anatomiya Laboratoriyasi, a free interactive 3D anatomy atlas for Uzbek-speaking medical students."),
     dict(file="contact.html", key="contact", name="Contact",
-         title="Contact · Asadbek Sultonov",
-         desc="Contact Asadbek Sultonov, orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, about research collaborations and clinical projects."),
+         title="Contact Asadbek Sultonov · Orthopedics, Tashkent",
+         desc="Contact Asadbek Sultonov, orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, and find the hospital phone number for appointments."),
 ]
 MENU = ["about", "experience", "research", "achievements", "skills", "projects"]
 BLOG = dict(file="blog/", key="blog", name="Blog")
@@ -77,14 +77,25 @@ PERSON = {
     "@type": "Person",
     "@id": PERSON_ID,
     "name": "Asadbek Sultonov",
+    "givenName": "Asadbek",
+    "familyName": "Sultonov",
+    "honorificSuffix": "MD",
+    "alternateName": "Асадбек Султонов",
     "url": BASE,
+    "sameAs": ["https://www.linkedin.com/in/asadbek-sultonov-97b82815b"],
     "image": BASE + "assets/img/gallery/portrait-suit.jpg",
     "jobTitle": "Orthopedic Surgery Resident (PGY-2)",
     "email": "mailto:" + EMAIL,
-    "description": "PGY2 orthopedic surgery resident at Akfa Medline University Hospital in Tashkent with interests in arthroplasty, arthroscopy and AI in orthopedics.",
+    "description": "PGY2 orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, Uzbekistan, with interests in arthroplasty, arthroscopy and AI in orthopedics.",
+    "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Orthopedic surgery resident",
+        "occupationLocation": {"@type": "City", "name": "Tashkent"},
+    },
     "worksFor": {
         "@type": "Hospital",
         "name": "Akfa Medline University Hospital",
+        "url": "https://akfamedline.uz/",
         "address": {"@type": "PostalAddress", "addressLocality": "Tashkent", "addressCountry": "UZ"},
     },
     "alumniOf": {

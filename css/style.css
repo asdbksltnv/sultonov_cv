@@ -622,6 +622,8 @@ body.menu-open{ overflow: hidden; }
 .about-copy .chip-row{ margin-top: var(--s-200); }
 .about-side{ display: flex; flex-direction: column; gap: var(--s-300); }
 .card-title{ margin-bottom: var(--s-100); }
+.places-guides{ max-width: 680px; margin-top: var(--s-400); color: var(--text-secondary); }
+.contact-patients{ margin-top: var(--s-300); }
 
 .edu > div{
   display: grid;

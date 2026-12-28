@@ -44,12 +44,12 @@ NAMES = [
 # (English, Uzbek, Russian). Longer, more specific strings come first.
 T = [
     # ---------- page titles and descriptions ----------
-    ("About Asadbek Sultonov · Orthopedic surgery resident in Tashkent",
-     "Asadbek Sultonov haqida · Toshkentdagi ortopediya ordinatori",
-     "Об Асадбеке Султонове · ординатор по ортопедии в Ташкенте"),
-    ("Asadbek Sultonov, PGY2 orthopedic surgery resident at Akfa Medline University Hospital in Tashkent: trauma, arthroplasty, arthroscopy and clinical AI.",
-     "Asadbek Sultonov – Toshkentdagi Akfa Medline University Hospital ortopediya ordinatori: travmatologiya, artroplastika, artroskopiya va klinik AI.",
-     "Асадбек Султонов – ординатор по ортопедии в Akfa Medline University Hospital, Ташкент: травматология, артропластика, артроскопия и клинический ИИ."),
+    ("About Asadbek Sultonov · Orthopedic resident doctor in Tashkent, from Andijan",
+     "Asadbek Sultonov · Toshkentdagi ortoped shifokor-ordinator, Andijondan",
+     "Асадбек Султонов · врач-ординатор, ортопед в Ташкенте, из Андижана"),
+    ("Asadbek Sultonov, MD, orthopedic surgery resident in Tashkent who grew up in Andijan, Uzbekistan. Trauma, joint replacement, arthroscopy and clinical AI.",
+     "Asadbek Sultonov – Andijonda ulgʻaygan, Toshkentda ishlaydigan ortoped shifokor-ordinator. Travmatologiya, endoprotezlash, artroskopiya va klinik AI.",
+     "Асадбек Султонов – врач-ординатор по ортопедии в Ташкенте, вырос в Андижане. Травматология, эндопротезирование, артроскопия и клинический ИИ."),
     ("Clinical experience · Asadbek Sultonov",
      "Klinik tajriba · Asadbek Sultonov",
      "Клинический опыт · Асадбек Султонов"),
@@ -74,12 +74,17 @@ T = [
     ("Clinical, research and technical skills of Asadbek Sultonov, from evidence based medicine and meta-analysis to data analysis in Python.",
      "Asadbek Sultonovning klinik, ilmiy va texnik koʻnikmalari: dalillarga asoslangan tibbiyot va meta-tahlildan Pythonda maʼlumotlar tahliligacha.",
      "Клинические, исследовательские и технические навыки Асадбека Султонова: от доказательной медицины и метаанализа до анализа данных на Python."),
-    ("Contact · Asadbek Sultonov",
-     "Aloqa · Asadbek Sultonov",
-     "Контакты · Асадбек Султонов"),
-    ("Contact Asadbek Sultonov, orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, about research collaborations and clinical projects.",
-     "Ilmiy hamkorlik va klinik loyihalar boʻyicha Toshkentdagi Akfa Medline University Hospital ortopediya ordinatori Asadbek Sultonov bilan bogʻlaning.",
-     "Свяжитесь с Асадбеком Султоновым, ординатором по ортопедии в Akfa Medline University Hospital в Ташкенте, по вопросам научного сотрудничества и клинических проектов."),
+    ("Contact Asadbek Sultonov · Orthopedics, Tashkent",
+     "Aloqa · Asadbek Sultonov, ortopediya, Toshkent",
+     "Контакты · Асадбек Султонов, ортопедия, Ташкент"),
+    ("Contact Asadbek Sultonov, orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, and find the hospital phone number for appointments.",
+     "Toshkentdagi Akfa Medline University Hospital ortopediya ordinatori Asadbek Sultonov bilan bogʻlanish va ortoped qabuliga yozilish uchun shifoxona telefoni.",
+     "Связаться с Асадбеком Султоновым, ординатором по ортопедии в Akfa Medline University Hospital в Ташкенте. Телефон больницы для записи к ортопеду."),
+    ("For patients", "Bemorlar uchun", "Пациентам"),
+    ("To see an orthopedist at the hospital in Tashkent, call <a", "Toshkentdagi shifoxonada ortoped qabuliga yozilish uchun <a", "Чтобы записаться к ортопеду в больнице в Ташкенте, позвоните по номеру <a"),
+    ('</a> or book on <a class="text-link" href="https://akfamedline.uz/" target="_blank" rel="noopener">akfamedline.uz</a>. Please do not send medical records or X-rays by email.',
+     '</a> raqamiga qoʻngʻiroq qiling yoki <a class="text-link" href="https://akfamedline.uz/" target="_blank" rel="noopener">akfamedline.uz</a> saytida yoziling. Iltimos, tibbiy hujjatlar va rentgen suratlarini elektron pochta orqali yubormang.',
+     '</a> или запишитесь на сайте <a class="text-link" href="https://akfamedline.uz/" target="_blank" rel="noopener">akfamedline.uz</a>. Пожалуйста, не присылайте медицинские документы и рентгеновские снимки по электронной почте.'),
     ("Projects · Asadbek Sultonov",
      "Loyihalar · Asadbek Sultonov",
      "Проекты · Асадбек Султонов"),
@@ -122,12 +127,12 @@ T = [
     for n in names
 ] + [
     # ---------- head ----------
-    ("Orthopedic surgery resident and clinical AI researcher",
-     "Ortopediya ordinatori va klinik sunʼiy intellekt tadqiqotchisi",
-     "Ординатор по ортопедии и исследователь в области клинического ИИ"),
-    ("Asadbek Sultonov, PGY2 orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, researching bone regeneration and AI for knee osteoarthritis.",
-     "Asadbek Sultonov – Toshkentdagi Akfa Medline University Hospital ortopediya ordinatori. Suyak regeneratsiyasi va tizza osteoartriti uchun AI boʻyicha tadqiqotlar.",
-     "Асадбек Султонов – ординатор по ортопедии в Akfa Medline University Hospital в Ташкенте. Исследует регенерацию кости и ИИ для оценки остеоартрита колена."),
+    ("Asadbek Sultonov · Orthopedic surgery resident in Tashkent, Uzbekistan",
+     "Asadbek Sultonov · Ortoped shifokor-ordinator, Toshkent, Oʻzbekiston",
+     "Асадбек Султонов · Врач-ординатор, ортопед, Ташкент, Узбекистан"),
+    ("Asadbek Sultonov, MD, orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, Uzbekistan. Joint replacement, arthroscopy, trauma and research.",
+     "Asadbek Sultonov – Toshkentdagi Akfa Medline University Hospital ortoped shifokor-ordinatori. Tizza va bel ogʻrigʻi, artroskopiya, endoprotez haqida qoʻllanmalar.",
+     "Асадбек Султонов – врач-ординатор по ортопедии в Akfa Medline University Hospital, Ташкент. Памятки о боли в колене и спине, артроскопии и эндопротезах."),
     ("PGY2 orthopedic surgery resident at Akfa Medline University Hospital. Clinical work, applied AI research, publications and awards.",
      "Akfa Medline University Hospital ortopediya ordinatori. Klinik ish, amaliy AI tadqiqotlari, nashrlar va mukofotlar.",
      "Ординатор по ортопедии в Akfa Medline University Hospital. Клиническая работа, прикладные исследования ИИ, публикации и награды."),
@@ -158,7 +163,7 @@ T = [
     ("(opens in a new tab)", "(yangi oynada ochiladi)", "(откроется в новой вкладке)"),
 
     # ---------- hero ----------
-    ("Orthopedic resident<br> at AMUH", "AMUH ortopediya<br> ordinatori", "Ординатор<br> по ортопедии в AMUH"),
+    ("Orthopedic surgery<br> resident in Tashkent", "Toshkentdagi<br> ortopediya ordinatori", "Ординатор<br> по ортопедии в Ташкенте"),
     ("<strong>I'm Asadbek Sultonov,</strong> a PGY2 resident at Akfa Medline University Hospital in Tashkent, interested in arthroplasty, arthroscopy and AI in orthopedics.",
      "<strong>Men Asadbek Sultonov,</strong> Toshkentdagi Akfa Medline University Hospital ikkinchi yil ordinatoriman. Artroplastika, artroskopiya va ortopediyada sunʼiy intellektga qiziqaman.",
      "<strong>Я Асадбек Султонов,</strong> ординатор второго года в Akfa Medline University Hospital в Ташкенте. Интересуюсь артропластикой, артроскопией и применением ИИ в ортопедии."),
@@ -178,7 +183,20 @@ T = [
     (">Pass</dd>", ">Topshirgan</dd>", ">Сдан</dd>"),
 
     # ---------- about ----------
-    ("Clinical training, research and teaching", "Klinik tayyorgarlik, ilmiy tadqiqot va oʻqitish", "Клиническая подготовка, исследования и преподавание"),
+    ("Orthopedic surgery resident in Tashkent, Uzbekistan</h1>", "Oʻzbekiston, Toshkentdagi ortopediya ordinatori</h1>", "Ординатор по ортопедии в Ташкенте, Узбекистан</h1>"),
+    (">Tashkent and Andijan</h2>", ">Toshkent va Andijon</h2>", ">Ташкент и Андижан</h2>"),
+    ("The two cities in Uzbekistan where I have studied and worked.", "Oʻzbekistonda oʻqigan va ishlagan ikki shahrim.", "Два города Узбекистана, где я учился и работал."),
+    (">Tashkent</h3>", ">Toshkent</h3>", ">Ташкент</h3>"),
+    (">Andijan</h3>", ">Andijon</h3>", ">Андижан</h3>"),
+    ('I work as an orthopedic surgery resident at Akfa Medline University Hospital, taking part in outpatient, inpatient and operative care under supervision. The phone number for appointments is on the <a class="text-link" href="contact.html">contact page</a>.',
+     'Akfa Medline University Hospitalda ortopediya ordinatori boʻlib ishlayman: nazorat ostida ambulator, statsionar va operatsion yordamda ishtirok etaman. Ortoped qabuliga yozilish uchun telefon <a class="text-link" href="contact.html">aloqa sahifasida</a>.',
+     'Работаю ординатором по ортопедии в Akfa Medline University Hospital: под руководством наставников участвую в амбулаторной, стационарной и оперативной помощи. Телефон для записи к ортопеду есть на <a class="text-link" href="contact.html">странице контактов</a>.'),
+    ("I went to school here, and in 2024 I worked as a physician assistant at Neuronet Ultra, helping care for patients with back pain. My clinical work today is in Tashkent.",
+     "Shu yerda maktabni tugatganman, 2024 yilda esa Neuronet Ultra klinikasida shifokor yordamchisi boʻlib, beli ogʻrigan bemorlarga yordam berganman. Hozirgi klinik ishim Toshkentda.",
+     "Здесь я окончил школу, а в 2024 году работал ассистентом врача в Neuronet Ultra и помогал вести пациентов с болью в спине. Сейчас моя клиническая работа проходит в Ташкенте."),
+    ('I also write free guides for patients about knee pain, joint replacement, arthroscopy and herniated discs, in <a class="text-link" href="uz/bemorlarga/" hreflang="uz">Uzbek</a> and <a class="text-link" href="ru/patsientam/" hreflang="ru">Russian</a>.',
+     'Shuningdek, tizza ogʻrigʻi, endoprotezlash, artroskopiya va bel churrasi haqida <a class="text-link" href="bemorlarga/">bemorlar uchun bepul qoʻllanmalar</a> yozaman.',
+     'Ещё я пишу <a class="text-link" href="patsientam/">бесплатные памятки для пациентов</a> о боли в колене, эндопротезировании, артроскопии и грыже поясничного отдела.'),
     ("I'm a PGY2 orthopedic surgery resident at Akfa Medline University Hospital with a strong interest in trauma, orthopedics, evidence based medicine and clinical research. I prepare journal clubs, appraise the literature, and write educational material for patients and for the hospital website.",
      "Men Akfa Medline University Hospital klinikasida ikkinchi yil ortopediya ordinatoriman. Travmatologiya, ortopediya, dalillarga asoslangan tibbiyot va klinik tadqiqotlarga katta qiziqishim bor. Jurnal klublarini tayyorlayman, ilmiy adabiyotlarni tahlil qilaman, bemorlar va shifoxona sayti uchun oʻquv materiallari yozaman.",
      "Я ординатор второго года по ортопедии в Akfa Medline University Hospital. Меня особенно интересуют травматология, ортопедия, доказательная медицина и клинические исследования. Готовлю журнальные клубы, анализирую научную литературу и пишу образовательные материалы для пациентов и для сайта больницы."),
@@ -518,7 +536,7 @@ SAME = re.compile(
     r"^(Asadbek Sultonov|Asadbek|Sultonov|LinkedIn|English|I|III|AS|EN|UZ|RU|Python|NumPy|SciPy|Pandas|ePoster|AAHKS 2026|"
     r"Harvard Business Case Competition|AKFA MEDINNOVA Expo 2023|Central Asian University|"
     r"Medicine of the Future 2024|Healthcare of the Future|CAU Tech Summit '25|USMLE Step 1|"
-    r"Biomedical Materials & Devices|American Heart Association|Cleveland Clinic|“Oddiy Talaba”|3D Anatomiya Laboratoriyasi|asadbeksltnv90@gmail\.com|DOI .*|"
+    r"Biomedical Materials & Devices|American Heart Association|Cleveland Clinic|“Oddiy Talaba”|3D Anatomiya Laboratoriyasi|asadbeksltnv90@gmail\.com|akfamedline\.uz|DOI .*|"
     r"[\d.,%<+ –—·()]+|.*\b(Studies|Study|Uzbekistan|Cases|Diabetes)$|"
     r"Asadbek Sultonov, Mukhammadbektosh.*)$"
 )
