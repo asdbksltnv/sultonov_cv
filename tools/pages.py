@@ -48,7 +48,7 @@ PAGES = [
          desc="Clinical, research and technical skills of Asadbek Sultonov, from evidence based medicine and meta-analysis to data analysis in Python."),
     dict(file="projects.html", key="projects", name="Projects",
          title="Projects · Asadbek Sultonov",
-         desc="Software by Asadbek Sultonov, including 3D Anatomiya Laboratoriyasi, a free interactive 3D anatomy atlas for Uzbek-speaking medical students."),
+         desc="Software by Asadbek Sultonov: Knee Lab, an interactive 3D model of knee biomechanics, and 3D Anatomiya Laboratoriyasi, a free 3D anatomy atlas in Uzbek."),
     dict(file="contact.html", key="contact", name="Contact",
          title="Contact Asadbek Sultonov · Orthopedics, Tashkent",
          desc="Contact Asadbek Sultonov, orthopedic surgery resident at Akfa Medline University Hospital in Tashkent, and find the hospital phone number for appointments."),
@@ -82,7 +82,7 @@ PERSON = {
     "honorificSuffix": "MD",
     "alternateName": "Асадбек Султонов",
     "url": BASE,
-    "sameAs": ["https://www.linkedin.com/in/asadbek-sultonov-97b82815b"],
+    "sameAs": ["https://www.linkedin.com/in/asadbek-sultonov-97b82815b", "https://t.me/sltnv_90"],
     "image": BASE + "assets/img/gallery/portrait-suit.jpg",
     "jobTitle": "Orthopedic Surgery Resident (PGY-2)",
     "email": "mailto:" + EMAIL,
@@ -125,6 +125,20 @@ ANATOMY_APP = {
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Any (web browser)",
     "inLanguage": "uz",
+    "isAccessibleForFree": True,
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+    "author": {"@id": PERSON_ID},
+}
+
+KNEE_APP = {
+    "@type": "WebApplication",
+    "name": "Knee Lab",
+    "url": "https://knee-lab.hdpdf.workers.dev/",
+    "image": BASE + "assets/img/projects/knee-lab.jpg",
+    "description": "An interactive 3D knee for learning how the joint moves, carries load and fails.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any (web browser)",
+    "inLanguage": "en-GB",  # not plain "en": tools/i18n.py rewrites that to the page language
     "isAccessibleForFree": True,
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
     "author": {"@id": PERSON_ID},
@@ -178,7 +192,7 @@ def structured(p):
         if p["key"] == "research":
             graph.append(PAPER)
         if p["key"] == "projects":
-            graph.append(ANATOMY_APP)
+            graph += [KNEE_APP, ANATOMY_APP]
     return jsonld({"@context": "https://schema.org", "@graph": graph})
 
 

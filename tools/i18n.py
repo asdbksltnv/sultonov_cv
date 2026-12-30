@@ -82,15 +82,15 @@ T = [
      "Связаться с Асадбеком Султоновым, ординатором по ортопедии в Akfa Medline University Hospital в Ташкенте. Телефон больницы для записи к ортопеду."),
     ("For patients", "Bemorlar uchun", "Пациентам"),
     ("To see an orthopedist at the hospital in Tashkent, call <a", "Toshkentdagi shifoxonada ortoped qabuliga yozilish uchun <a", "Чтобы записаться к ортопеду в больнице в Ташкенте, позвоните по номеру <a"),
-    ('</a> or book on <a class="text-link" href="https://akfamedline.uz/" target="_blank" rel="noopener">akfamedline.uz</a>. Please do not send medical records or X-rays by email.',
-     '</a> raqamiga qoʻngʻiroq qiling yoki <a class="text-link" href="https://akfamedline.uz/" target="_blank" rel="noopener">akfamedline.uz</a> saytida yoziling. Iltimos, tibbiy hujjatlar va rentgen suratlarini elektron pochta orqali yubormang.',
-     '</a> или запишитесь на сайте <a class="text-link" href="https://akfamedline.uz/" target="_blank" rel="noopener">akfamedline.uz</a>. Пожалуйста, не присылайте медицинские документы и рентгеновские снимки по электронной почте.'),
+    ('</a> or book on <a class="text-link" href="https://akfamedline.uz/" target="_blank" rel="noopener">akfamedline.uz</a>. Please do not send medical records or X-rays by email or Telegram.',
+     '</a> raqamiga qoʻngʻiroq qiling yoki <a class="text-link" href="https://akfamedline.uz/" target="_blank" rel="noopener">akfamedline.uz</a> saytida yoziling. Iltimos, tibbiy hujjatlar va rentgen suratlarini elektron pochta yoki Telegram orqali yubormang.',
+     '</a> или запишитесь на сайте <a class="text-link" href="https://akfamedline.uz/" target="_blank" rel="noopener">akfamedline.uz</a>. Пожалуйста, не присылайте медицинские документы и рентгеновские снимки по электронной почте или в Telegram.'),
     ("Projects · Asadbek Sultonov",
      "Loyihalar · Asadbek Sultonov",
      "Проекты · Асадбек Султонов"),
-    ("Software by Asadbek Sultonov, including 3D Anatomiya Laboratoriyasi, a free interactive 3D anatomy atlas for Uzbek-speaking medical students.",
-     "Asadbek Sultonov yaratgan dasturlar, jumladan 3D Anatomiya Laboratoriyasi – oʻzbek tilida oʻqiydigan tibbiyot talabalari uchun bepul interaktiv 3D anatomiya atlasi.",
-     "Программы Асадбека Султонова, в том числе 3D Anatomiya Laboratoriyasi – бесплатный интерактивный 3D атлас анатомии для студентов медицинских вузов, обучающихся на узбекском языке."),
+    ("Software by Asadbek Sultonov: Knee Lab, an interactive 3D model of knee biomechanics, and 3D Anatomiya Laboratoriyasi, a free 3D anatomy atlas in Uzbek.",
+     "Asadbek Sultonov yaratgan dasturlar: Knee Lab – tizza biomexanikasining interaktiv 3D modeli va 3D Anatomiya Laboratoriyasi – oʻzbek tilidagi bepul 3D anatomiya atlasi.",
+     "Программы Асадбека Султонова: Knee Lab – интерактивная 3D модель биомеханики колена и 3D Anatomiya Laboratoriyasi – бесплатный 3D атлас анатомии на узбекском языке."),
 
     # ---------- page headers, home page cards, previous/next ----------
     ("Who I am, where I trained and the languages I work in.",
@@ -111,7 +111,7 @@ T = [
     ("Publications, conference presentations and applied AI projects.", "Nashrlar, konferensiyalardagi maʼruzalar va amaliy AI loyihalari.", "Публикации, доклады на конференциях и прикладные проекты ИИ."),
     ("Olympiad awards, certificates and life support credentials.", "Olimpiada mukofotlari, sertifikatlar va hayotni qoʻllab-quvvatlash guvohnomalari.", "Награды олимпиад, сертификаты и удостоверения по реанимации."),
     ("Clinical, research and technical skills.", "Klinik, ilmiy va texnik koʻnikmalar.", "Клинические, исследовательские и технические навыки."),
-    ("A free 3D anatomy atlas I built for medical students.", "Tibbiyot talabalari uchun yaratgan bepul 3D anatomiya atlasim.", "Бесплатный 3D атлас анатомии, который я создал для студентов медицинских вузов."),
+    ("A 3D anatomy atlas and a knee biomechanics lab I built for medical students.", "Tibbiyot talabalari uchun yaratgan 3D anatomiya atlasim va tizza biomexanikasi laboratoriyam.", "3D атлас анатомии и лаборатория биомеханики колена, которые я создал для студентов медицинских вузов."),
     ("Conferences, clinical training and moments from my medical career.", "Konferensiyalar, klinik tayyorgarlik va tibbiy faoliyatimdagi lahzalar.", "Конференции, клиническая подготовка и моменты из моей медицинской карьеры."),
     ("<span>Contact details</span>", "<span>Aloqa maʼlumotlari</span>", "<span>Контакты</span>"),
     ('aria-label="More pages"', 'aria-label="Boshqa sahifalar"', 'aria-label="Другие страницы"'),
@@ -509,6 +509,25 @@ T = [
     ("Built with React and Three.js on anatomical scans from BodyParts3D (DBCLS) and Z-Anatomy, shared under CC BY-SA licences.",
      "React va Three.js yordamida BodyParts3D (DBCLS) va Z-Anatomy anatomik skanerlari asosida yaratilgan; ular CC BY-SA litsenziyalari ostida tarqatiladi.",
      "Создано на React и Three.js на основе анатомических сканов BodyParts3D (DBCLS) и Z-Anatomy, которые распространяются по лицензиям CC BY-SA."),
+    (">Interface in English<", ">Interfeys ingliz tilida<", ">Интерфейс на английском<"),
+    ("An interactive 3D knee for learning how the joint moves, carries load and fails.",
+     "Tizza boʻgʻimi qanday harakatlanishi, yukni qanday koʻtarishi va qanday shikastlanishini oʻrganish uchun interaktiv 3D model.",
+     "Интерактивная 3D модель колена, которая показывает, как сустав движется, несёт нагрузку и повреждается."),
+    ("Bend a knee built from real MRI anatomy, load it with walking, stairs or a squat, then cut a ligament, tear a meniscus or flatten the trochlear groove and see how the joint responds. 18 short lessons link each idea to clinical practice, from the Lachman test to patellar dislocation.",
+     "Haqiqiy MRT anatomiyasi asosida yaratilgan tizzani buking, unga yurish, zinadan chiqish yoki oʻtirib-turish yukini bering, soʻng boylamni kesing, meniskni yirting yoki son suyagi gʻaltagi egatini tekislang va boʻgʻim qanday javob berishini koʻring. 18 ta qisqa dars har bir mavzuni klinik amaliyot bilan bogʻlaydi: Laxman testidan tizza qopqogʻi chiqishigacha.",
+     "Сгибайте колено, построенное по реальной МРТ-анатомии, нагружайте его ходьбой, подъёмом по лестнице или приседанием, затем пересеките связку, разорвите мениск или сгладьте борозду блока бедренной кости и посмотрите, как ответит сустав. 18 коротких уроков связывают каждую тему с клинической практикой: от теста Лахмана до вывиха надколенника."),
+    (">Or go straight to a topic<", ">Yoki kerakli mavzuni darhol oching<", ">Или сразу откройте нужную тему<"),
+    ('aria-label="Knee Lab topics"', 'aria-label="Knee Lab mavzulari"', 'aria-label="Темы Knee Lab"'),
+    (">ACL</a>", ">Oldingi xochsimon boylam</a>", ">Передняя крестообразная связка</a>"),
+    (">Collateral ligaments</a>", ">Yon boylamlar</a>", ">Боковые связки</a>"),
+    (">Meniscus</a>", ">Menisk</a>", ">Мениск</a>"),
+    (">Joint forces</a>", ">Boʻgʻimdagi kuchlar</a>", ">Нагрузка на сустав</a>"),
+    (">Trochlear dysplasia</a>", ">Troxlea displaziyasi</a>", ">Дисплазия блока</a>"),
+    (">Patellar dislocation</a>", ">Tizza qopqogʻi chiqishi</a>", ">Вывих надколенника</a>"),
+    (">Open lab</a>", ">Erkin laboratoriya</a>", ">Свободная лаборатория</a>"),
+    ("Built with Three.js on the Open Knee(s) MRI model and bone shafts from Z-Anatomy, derived from BodyParts3D (DBCLS). The adapted models are shared under CC BY-SA 4.0. For learning, not for clinical decisions.",
+     "Three.js yordamida Open Knee(s) MRT modeli va BodyParts3D (DBCLS) asosidagi Z-Anatomy suyak modellari negizida yaratilgan. Moslashtirilgan modellar CC BY-SA 4.0 litsenziyasi ostida tarqatiladi. Oʻrganish uchun, klinik qarorlar uchun emas.",
+     "Создано на Three.js на основе МРТ-модели Open Knee(s) и моделей костей Z-Anatomy, производных от BodyParts3D (DBCLS). Адаптированные модели распространяются по лицензии CC BY-SA 4.0. Для обучения, не для клинических решений."),
 
     # ---------- contact ----------
     ("Open to research collaborations and clinical projects", "Ilmiy hamkorlik va klinik loyihalar uchun ochiqman", "Открыт к научному сотрудничеству и клиническим проектам"),
@@ -533,10 +552,10 @@ MONTH_RE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?=( 
 
 # Text that is the same in every language (names, acronyms, titles)
 SAME = re.compile(
-    r"^(Asadbek Sultonov|Asadbek|Sultonov|LinkedIn|English|I|III|AS|EN|UZ|RU|Python|NumPy|SciPy|Pandas|ePoster|AAHKS 2026|"
+    r"^(Asadbek Sultonov|Asadbek|Sultonov|LinkedIn|Telegram|English|I|III|AS|EN|UZ|RU|Python|NumPy|SciPy|Pandas|ePoster|AAHKS 2026|"
     r"Harvard Business Case Competition|AKFA MEDINNOVA Expo 2023|Central Asian University|"
     r"Medicine of the Future 2024|Healthcare of the Future|CAU Tech Summit '25|USMLE Step 1|"
-    r"Biomedical Materials & Devices|American Heart Association|Cleveland Clinic|“Oddiy Talaba”|3D Anatomiya Laboratoriyasi|asadbeksltnv90@gmail\.com|akfamedline\.uz|DOI .*|"
+    r"Biomedical Materials & Devices|American Heart Association|Cleveland Clinic|“Oddiy Talaba”|3D Anatomiya Laboratoriyasi|Knee Lab|asadbeksltnv90@gmail\.com|akfamedline\.uz|DOI .*|"
     r"[\d.,%<+ –—·()]+|.*\b(Studies|Study|Uzbekistan|Cases|Diabetes)$|"
     r"Asadbek Sultonov, Mukhammadbektosh.*)$"
 )

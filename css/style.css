@@ -989,6 +989,7 @@ html:not(.js) .chart-table{ display: block; }
   gap: var(--s-500);
   align-items: center;
 }
+.project + .project{ margin-top: var(--s-300); }
 .project-media{
   display: block;
   overflow: hidden;
